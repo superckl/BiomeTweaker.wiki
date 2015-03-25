@@ -6,4 +6,4 @@ Second, you can specify where BiomeTweaker should look for scripts. This takes t
 
     "include":["ExampleTweaks.cfg", "TestTweaks.cfg", "THisISSTIllfinE.what"]
 
-This tells BiomeTweaker that it should look for scripts named "ExampleTweaks.cfg", "TestTweaks.cfg", and "THisISSTIllfinE.what" in the config folder. If such a file does not exist, it will be created. **The scripts are loaded and run in the order you specify them here.**
+This tells BiomeTweaker that it should look for scripts named "ExampleTweaks.cfg", "TestTweaks.cfg", and "THisISSTIllfinE.what" in the config folder. If such a file does not exist, it will be created. **The scripts are loaded and run in the order you specify here.**
