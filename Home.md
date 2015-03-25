@@ -1,5 +1,6 @@
 Welcome to the BiomeTweaker wiki! Here you will find documentation on what BiomeTweaker can do as well as how to write scripts for it. Click one of the following links to get started:
 
+* [FAQ & QA](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-QA)
 * [Main Configuration File](https://github.com/superckl/BiomeTweaker/wiki/Main-Configuration-File)
 * [Basic Script Commands](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands)
 * Example Script
