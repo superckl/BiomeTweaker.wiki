@@ -18,12 +18,16 @@ This assignment tells the object 'myBiomes' that it is representing four biomes.
 
 ## forAllBiomes
 
-Again, 'forAllBiomes' does what you might expect. This assignment takes no arguments, and simply indicates that the object should represent all registered biomes. This is useful for applying universal tweaks.
+Again, 'forAllBiomes' does what you might expect. This assignment takes no arguments, and simply indicates that the object should represent all registered biomes. This is useful for applying universal tweaks. See the first example given.
 
 ## newBiomes
 
 Yet again, 'newBiomes' does what it sounds like it does. This assignment takes at least 3 arguments, but you can provide as many as you want - following a few rules.
 
 * The last argument must be a non-negative integer. This specifies the weight (how often they appear) of the biomes for world generation.
+
 * The second to last argument must be a String (of the form '"something"'). This specifies the biome type. A list of already established types can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L167), however you can really put anything you want here and a new type will be created.
+
 * The rest of the arguments must all be non-negative integers. These specify the biome IDs of the biomes that will be created. **Make sure these don't conflict with existing biomes.**
+
+    myNewBiomes = newBiomes(234, 252, 37, "WARM", 10)
