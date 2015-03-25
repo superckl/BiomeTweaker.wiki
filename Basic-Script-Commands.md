@@ -49,3 +49,14 @@ This is telling the 'myBiomes' object (which should have been defined earlier) t
 The remove commands removes the biomes from world generation. It takes not arguments. See the [FAQ page](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-QA) for more information on the details of this. Example:
 
     myBiomes.remove()
+
+## addFlower & removeFlower
+
+Currently, these are essentially useless. These commands allow you to add blocks to Forge's flower collection for a biome, which isn't ever used by anything. The addFlower command takes three arguments, a String for the block, a non-negative integer for the block's metadata, and a non-negative integer for the flower's weight. The removeFlower commands does not take the weight argument. Example:
+
+    myBiomes.addFlower("minecraft:yellow_flower", 0, 10)
+    myBiomes.removeFlower("minecraft:yellow_flower", 0)
+
+## set
+
+This is by far the most useful command, allowing you to tweak nearly every setting of a biome.
