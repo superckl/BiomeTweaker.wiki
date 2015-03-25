@@ -30,5 +30,7 @@ Yet again, 'newBiomes' does what it sounds like it does. This assignment takes a
 
 * The rest of the arguments must all be non-negative integers. These specify the biome IDs of the biomes that will be created. **Make sure these don't conflict with existing biomes.**
 
+Example:
+
     myNewBiomes = newBiomes(234, 252, 37, "WARM", 10)
 
