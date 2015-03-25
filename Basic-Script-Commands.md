@@ -38,3 +38,14 @@ Now that we've defined our object, let's actually do some stuff with it.
 
 # Operating on Objects
 
+In general, the period operator ('.') is used to operate on an object. Basically, this tells the object to do something. Here's an example:
+
+    myBiomes.set("temperature", 0)
+
+This is telling the 'myBiomes' object (which should have been defined earlier) to set the temperature field to 0.
+
+## remove
+
+The remove commands removes the biomes from world generation. It takes not arguments. See the [FAQ page](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-QA) for more information on the details of this. Example:
+
+    myBiomes.remove()
