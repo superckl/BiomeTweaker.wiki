@@ -34,3 +34,7 @@ Example:
 
     myNewBiomes = newBiomes(234, 252, 37, "WARM", 10)
 
+Now that we've defined our object, let's actually do some stuff with it.
+
+# Operating on Objects
+
