@@ -11,8 +11,7 @@ Take the following script
     taigaBiome.addSpawn("net.minecraft.entity.monster.EntityPigZombie", "MONSTER", 100, 4, 4)
     taigaBiome.addSpawn("net.minecraft.entity.monster.EntityMagmaCube", "MONSTER", 1, 4, 4)
     taigaBiome.set("temperature", 2.0)
-    taigaBiome.set("topBlock", "minecraft:netherrack")
-    taigaBiome.set("fillerBlock", "minecraft:netherrack")
+    taigaBiome.set("topBlock", "fillerBlock", "minecraft:netherrack")
     taigaBiome.set("enableRain", false)
 
 which has the following result:
