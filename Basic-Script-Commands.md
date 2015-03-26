@@ -71,7 +71,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "topBlock" - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:dirt". The argument is a String argument representing the block.
 
-* "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:stone".
+* "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:stone". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. The rest is always stone, because someone decided that should be hardcoded in. Maybe I'll ASM it later.
 
 * "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
@@ -86,3 +86,11 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 Example:
 
     myBiomes.set("topBlock", "minecraft:netherrack")
+
+## addSpawn
+
+This commands is used to add Entity spawns to  a biome. It takes five arguments. First, a String representing the name of the Entity. An example of this "net.minecraft.entity.monster.EntityPigZombie". The second argument is the type of spawn this should be registered as. there are four possible values for this: "CREATURE", "MONSTER", "CAVE_CREATURE", "WATER_CREATURE". They are pretty self-explanatory. The last three arguments are non-negative integers. First, the weight of the spawn. This determines how often the entity will spawn. Second, the minimum group count. This determines the minimum size of spawn groups. Third, the maximum group count.
+
+Example:
+
+    taigaBiome.addSpawn("net.minecraft.entity.monster.EntityPigZombie", "MONSTER", 100, 4, 4)
