@@ -80,3 +80,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 * "enableRain" - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
 * "enableSnow" - Like enableRain, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful is enableRain=true.
+
+Example:
+
+    myBiomes.set("topBlock", "minecraft:netherrack")
