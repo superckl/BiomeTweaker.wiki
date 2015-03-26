@@ -94,3 +94,11 @@ This commands is used to add Entity spawns to  a biome. It takes five arguments.
 Example:
 
     taigaBiome.addSpawn("net.minecraft.entity.monster.EntityPigZombie", "MONSTER", 100, 4, 4)
+
+## removeSpawn
+
+Used to remove an entity from a biome's spawn list. It takes a String argument for the Entity class and a String argument for the type. See addSpawn for possible types.
+
+Example:
+
+    hellBiome.removeSpawn("net.minecraft.entity.monster.EntityPigZombie", "MONSTER")
