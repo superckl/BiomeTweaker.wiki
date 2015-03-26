@@ -77,6 +77,8 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "humidity" - I'm not entirely certain what this does, haven't tested enough, although it seems to factor into a biome's foliage color along with temperature. Second argument is float.
 
+* "waterTint" - Again, not entirely sure. Probably takes a integer representation of a RGB hex value. Apparently applied to water color as a multiplier? Will test.
+
 * "enableRain" - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
 * "enableSnow" - Like enableRain, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful is enableRain=true.
