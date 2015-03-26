@@ -1,4 +1,4 @@
-Welcome to the BiomeTweaker wiki! Here you will find documentation on what BiomeTweaker can do as well as how to write scripts for it. Click one of the following links to get started:
+Welcome to the BiomeTweaker wiki! Here you will find documentation on what BiomeTweaker can do as well as how to write scripts for it. The mod is still under construction, so the information on this wiki may change or become outdated very quickly. Click one of the following links to get started:
 
 * [FAQ & QA](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-QA)
 * [Main Configuration File](https://github.com/superckl/BiomeTweaker/wiki/Main-Configuration-File)
