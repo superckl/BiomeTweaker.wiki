@@ -7,3 +7,19 @@ Below is a quick reference for possible script object and commands.
 * [forAllBiomes()](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#forallbiomes) - Creates an object representing all registered biomes.
 
 * [newBiomes(int ... biomeIDs, String type, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#newbiomes) - First creates biomes of the given IDs, and is then equivalent to "forBiomes".
+
+# Commands
+
+* [remove()](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#remove) - Used to remove the biomes from world generation.
+
+* [addFlower(String block, int metadata, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addflower--removeflower) - Used to add a flower to Forge's registry for a biome.
+
+* [removeFlower(String block, int metadata)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addflower--removeflower) - Used to remove a flower from Forge's registry for a biome.
+
+* [set(String ... fields, Object value)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) - Used to set various properties of biomes. The type of "value" depends on the field being set.
+
+* [addSpawn(String entityClass, String type, int weight, int minCount, int maxCount)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addspawn) - Used to add an entity to a biome's possible spawn list.
+
+* [removeSpawn(String entityClass, String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removespawn) - Used to remove an entity from a biome's possible spawn list.
+
+* [removeAllSpawns(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removeallspawns) - Used to remove all possible spawns from a biome's possible spawn list.
