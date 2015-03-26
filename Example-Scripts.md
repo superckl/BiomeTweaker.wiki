@@ -3,14 +3,17 @@
 Take the following script
 
     taigaBiome = forBiomes(5)
-taigaBiome.removeAllSpawns("CREATURE")
-taigaBiome.removeAllSpawns("WATER_CREATURE")
-taigaBiome.removeAllSpawns("CAVE_CREATURE")
-taigaBiome.removeAllSpawns("MONSTER")
-taigaBiome.addSpawn("net.minecraft.entity.monster.EntityGhast", "MONSTER", 50, 4, 4)
-taigaBiome.addSpawn("net.minecraft.entity.monster.EntityPigZombie", "MONSTER", 100, 4, 4)
-taigaBiome.addSpawn("net.minecraft.entity.monster.EntityMagmaCube", "MONSTER", 1, 4, 4)
-taigaBiome.set("temperature", 2.0)
-taigaBiome.set("topBlock", "minecraft:netherrack")
-taigaBiome.set("fillerBlock", "minecraft:netherrack")
-taigaBiome.set("enableRain", false)
+    taigaBiome.removeAllSpawns("CREATURE")
+    taigaBiome.removeAllSpawns("WATER_CREATURE")
+    taigaBiome.removeAllSpawns("CAVE_CREATURE")
+    taigaBiome.removeAllSpawns("MONSTER")
+    taigaBiome.addSpawn("net.minecraft.entity.monster.EntityGhast", "MONSTER", 50, 4, 4)
+    taigaBiome.addSpawn("net.minecraft.entity.monster.EntityPigZombie", "MONSTER", 100, 4, 4)
+    taigaBiome.addSpawn("net.minecraft.entity.monster.EntityMagmaCube", "MONSTER", 1, 4, 4)
+    taigaBiome.set("temperature", 2.0)
+    taigaBiome.set("topBlock", "minecraft:netherrack")
+    taigaBiome.set("fillerBlock", "minecraft:netherrack")
+    taigaBiome.set("enableRain", false)
+
+which has the following result:
+![](https://i.imgur.com/nYE9bmC.png)
