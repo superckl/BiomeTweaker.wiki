@@ -75,7 +75,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
-* "humidity" - I'm not entirely certain what this does, haven't tested enough. Second argument is float.
+* "humidity" - I'm not entirely certain what this does, haven't tested enough, although it seems to factor into a biome's foliage color along with temperature. Second argument is float.
 
 * "enableRain" - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
