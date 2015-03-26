@@ -59,4 +59,14 @@ Currently, these are essentially useless. These commands allow you to add blocks
 
 ## set
 
-This is by far the most useful command, allowing you to tweak nearly every setting of a biome.
+This is by far the most useful command, allowing you to tweak nearly every setting of a biome. This command takes two arguments. The first argument is a String to determine what value is set, and the second is what to set that value to. The type for the second argument depends on the first argument. Possible first argument are given below.
+
+* "name" - This will set the name of biome, usually displayed in the f3 debug display. The second argument must be a String.
+
+* "color" - This sets the color field for the biome. I really don't know what this does. It takes an integer value that represents a standard RGB hex value.
+
+* "height" - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. It takes a float argument, can be negative.
+
+* "heightVariation" - This determines how far the land generation will stray from the root height on average. Multiplied by 32 when generating.
+
+* "topBlock" - 
