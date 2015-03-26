@@ -102,3 +102,11 @@ Used to remove an entity from a biome's spawn list. It takes a String argument f
 Example:
 
     hellBiome.removeSpawn("net.minecraft.entity.monster.EntityPigZombie", "MONSTER")
+
+## removeAllSpawns
+
+This is used to remove all possible spawns of a certain type. It takes a String argument for the type.
+
+Example:
+
+    taigaBiome.removeAllSpawns("CREATURE")
