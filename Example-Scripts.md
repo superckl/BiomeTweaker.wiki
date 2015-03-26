@@ -17,3 +17,5 @@ Take the following script
 
 which has the following result:
 ![](https://i.imgur.com/nYE9bmC.png)
+
+As you can see, we've essentially turned the Taiga into an overworld nether. The values I used in the script are taken from BiomeTweaker's output for the Hell biome. Essentially, I remove all the regular spawns from Taiga, and insert values from the Hell biome. Notice that tress and grass did not generate, because netherrack is not a valid material to plant them on.
