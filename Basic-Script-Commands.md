@@ -65,8 +65,18 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "color" - This sets the color field for the biome. I really don't know what this does. It takes an integer value that represents a standard RGB hex value.
 
-* "height" - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. It takes a float argument, can be negative.
+* "height" - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. It takes a float argument, can be negative. The second argument is a float.
 
-* "heightVariation" - This determines how far the land generation will stray from the root height on average. Multiplied by 32 when generating.
+* "heightVariation" - This determines how far the land generation will stray from the root height on average. Multiplied by 32 when generating. The second argument is a float.
 
-* "topBlock" - 
+* "topBlock" - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:dirt". The argument is a String argument representing the block.
+
+* "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:stone".
+
+* "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
+
+* "humidity" - I'm not entirely certain what this does, haven't tested enough. Second argument is float.
+
+* "enableRain" - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
+
+* "enableSnow" - Like enableRain, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful is enableRain=true.
