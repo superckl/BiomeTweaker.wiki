@@ -69,7 +69,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "heightVariation" - This determines how far the land generation will stray from the root height on average. Multiplied by 32 when generating. The second argument is a float.
 
-* "topBlock" - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:dirt". The argument is a String argument representing the block.
+* "topBlock" - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a String argument representing the block.
 
 * "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:stone". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. The rest is always stone, because someone decided that should be hardcoded in. Maybe I'll ASM it later.
 
