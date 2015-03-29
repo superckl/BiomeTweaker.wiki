@@ -1,6 +1,6 @@
 Welcome to the BiomeTweaker wiki! Here you will find documentation on what BiomeTweaker can do as well as how to write scripts for it. The mod is still under construction, so the information on this wiki may change or become outdated very quickly. Click one of the following links to get started:
 
-* [FAQ & Issues](hhttps://github.com/superckl/BiomeTweaker/wiki/FAQ-&-Issues)
+* [FAQ & Issues](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-Issues)
 * [Quick Reference](https://github.com/superckl/BiomeTweaker/wiki/Quick-Reference)
 * [Main Configuration File](https://github.com/superckl/BiomeTweaker/wiki/Main-Configuration-File)
 * [Basic Script Commands](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands)
