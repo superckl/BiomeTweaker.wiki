@@ -1,4 +1,6 @@
-Here are some basic facts about biomes that may be useful when using BiomeTweaker:
+Here are some basic facts about biomes that may be useful when using BiomeTweaker.
+
+## FAQ
 
 * The scripting language is very likely to contain shortcomings. Please report any bugs you find to the [issue tracker](https://github.com/superckl/BiomeTweaker/issues).
 
@@ -11,3 +13,11 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 * Minecraft keeps all registered biomes in a fixed size array (256). Even if you specify BiomeTweaker should remove a biome, it will still be present in that array. It is only removed from the [BiomeManager](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java). This causes it to not appear in world generation, but other mods can still retrieve references to it. Completely removing a biome causes bad things to happen.
 
 * Tweaks are processed when FML indicates it has finished loading mods. This is done to ensure that all mods have registered their custom biomes, but it also means that other biome-related mods may not initially recognize biomes added through BiomeTweaker. If this is an issue for you, let me know.
+
+## Known Bugs & Issues
+
+* You can remove oceanic biomes. They are hardcoded into generation code. I'll look into this in the future.
+
+* Removing all biomes of a type may cause a crash. This isn't completely tested.
+
+* The mod "Realistic World Generation" does not support BiomeTweaker's addition and removal of biomes.
