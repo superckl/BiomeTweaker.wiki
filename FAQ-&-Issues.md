@@ -20,4 +20,4 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 * Removing all biomes of a type may cause a crash. This isn't completely tested.
 
-* The mod "Realistic World Generation" does not support BiomeTweaker's addition and removal of biomes.
+* The mod "Realistic World Generation" does not support BiomeTweaker's removal of biomes.
