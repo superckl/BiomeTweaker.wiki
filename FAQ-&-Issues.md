@@ -6,6 +6,8 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 * Script commands are run in the order you type them. If a script command comes before another one in your script file, it will be run before the other one.
 
+* BiomeTweaker heavily uses ASM to modify the BiomeGenBase class. This is required for "actualFillerBlock" setting to be a thing. This may not work with some modded biomes if they completely override the appropriate method. Submit an issue in such cases.
+
 * Biome IDs are always non-negative. This means if you provide a negative ID, bad things will happen (except for -1, for reasons. Still, only use non-negative ones). The IDs must be less than 256, or bad things will happen.
 
 * BiomeTweaker generates a report on every biome on startup. You can use this to copy biome properies and check for ID conflicts.
