@@ -71,7 +71,9 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "topBlock" - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a String argument representing the block.
 
-* "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:stone". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. The rest is always stone, because someone decided that should be hardcoded in. Maybe I'll ASM it later.
+* "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "actualFillerBlock" for the rest of the way to bedrock.
+
+* "actualFillerBlock" - Similar to fillerBlock, but controls what appears from bedrock up to about y=59. By default, this is set to "minecraft:stone".
 
 * "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
