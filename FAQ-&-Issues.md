@@ -18,7 +18,7 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 ## Known Bugs & Issues
 
-* You can remove oceanic biomes. They are hardcoded into generation code. I'll look into this in the future.
+* You can't remove oceanic biomes. They are hardcoded into generation code. I'll look into this in the future.
 
 * Removing all biomes of a type may cause a crash. This isn't completely tested. You can find biomes and there types [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L37).
 
