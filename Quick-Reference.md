@@ -23,3 +23,5 @@ Below is a quick reference for possible script object and commands.
 * [removeSpawn(String entityClass, String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removespawn) - Used to remove an entity from a biome's possible spawn list.
 
 * [removeAllSpawns(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removeallspawns) - Used to remove all possible spawns from a biome's possible spawn list.
+
+* [setStage(String stage)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setstage) - **Only works with the 'Tweaker' object.** Used to set tweak application stage.
