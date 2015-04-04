@@ -34,6 +34,11 @@ Example:
 
     myNewBiomes = newBiomes(234, 252, 37, "WARM", 10)
 
+There also exists a 'static' object called "Tweaker". This can always be used and does not need to be defined. Any commands that work on a biome object work with the Tweaker object, with the specification that you must specify the biome ID in each command. Example:
+
+    Tweaker.set(27, "liquidFillerBlock", "minecraft"lava")
+
+
 Now that we've defined our object, let's actually do some stuff with it.
 
 # Operating on Objects
@@ -74,6 +79,8 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 * "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "actualFillerBlock" for the rest of the way to bedrock.
 
 * "actualFillerBlock" - Similar to fillerBlock, but controls what appears from bedrock up to about y=59. By default, this is set to "minecraft:stone".
+
+* "liquidFillerBlock" - This is used to set what liquid fills a biome. This defaults to "minecraft:water". Can be used to change oceans and rivers.
 
 * "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
