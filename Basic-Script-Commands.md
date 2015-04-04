@@ -119,3 +119,11 @@ This is used to remove all possible spawns of a certain type. It takes a String 
 Example:
 
     taigaBiome.removeAllSpawns("CREATURE")
+
+## setStage
+
+**This command only works with the 'Tweaker' object. ** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/script/ScriptCommandManager.java#L18).
+
+Example:
+
+    Tweaker.setStage("PRE_INIT")
