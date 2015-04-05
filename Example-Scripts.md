@@ -1,3 +1,9 @@
+## Crimson Biome (Sort of)
+
+Covered in the following Youtube video:
+
+https://youtu.be/4EMEa07yKqw
+
 ## Turning Taiga Into Nether
 
 Take the following script
