@@ -88,6 +88,12 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "waterTint" - Again, not entirely sure. Probably takes a integer representation of a RGB hex value. Apparently applied to water color as a multiplier? Will test.
 
+* "grassColor" - Sets the color of grass and tall grass. Takes an integer representation of an RGB hex value.
+
+* "foliageColor" - Sets the color of trees and vines. Takes an integer representation of an RGB hex value.
+
+* "waterColor" - Added to the water color as a "tint". Takes an integer representation of an RGB hex value.
+
 * "enableRain" - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
 * "enableSnow" - Like enableRain, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful is enableRain=true.
