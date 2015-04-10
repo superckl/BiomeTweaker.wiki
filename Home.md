@@ -4,4 +4,5 @@ Welcome to the BiomeTweaker wiki! Here you will find documentation on what Biome
 * [Quick Reference](https://github.com/superckl/BiomeTweaker/wiki/Quick-Reference)
 * [Main Configuration File](https://github.com/superckl/BiomeTweaker/wiki/Main-Configuration-File)
 * [Basic Script Commands](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands)
+* [Commands](https://github.com/superckl/BiomeTweaker/wiki/Commands)
 * [Example Scripts](https://github.com/superckl/BiomeTweaker/wiki/Example-Scripts)
