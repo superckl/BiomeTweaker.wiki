@@ -70,9 +70,9 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "color" - This sets the color field for the biome. I really don't know what this does. It takes an integer value that represents a standard RGB hex value.
 
-* "height" - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. However, this is fairly loose. The actual height experienced may vary. It takes a float argument, can be negative. The second argument is a float.
+* "height" - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. However, this is fairly loose. The actual height experienced may vary. It takes a float argument, can be negative. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
 
-* "heightVariation" - This determines how far the land generation will stray from the root height on average. Seems to be multiplied by 32 when generating, but more extreme values have been experienced. The second argument is a float.
+* "heightVariation" - This determines how far the land generation will stray from the root height on average. Seems to be multiplied by 32 when generating, but more extreme values have been experienced. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
 
 * "topBlock" - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a String argument representing the block.
 
