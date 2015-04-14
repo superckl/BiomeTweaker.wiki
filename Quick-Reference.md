@@ -16,7 +16,7 @@ Below is a quick reference for possible script object and commands.
 
 * [removeFlower(String block, int metadata)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addflower--removeflower) - Used to remove a flower from Forge's registry for a biome.
 
-* [set(String ... fields, Object value)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) - Used to set various properties of biomes. The type of "value" depends on the field being set.
+* [set(String fields, Object value)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) - Used to set various properties of biomes. The type of "value" depends on the field being set.
 
 * [addSpawn(String entityClass, String type, int weight, int minCount, int maxCount)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addspawn) - Used to add an entity to a biome's possible spawn list.
 
