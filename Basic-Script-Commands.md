@@ -134,6 +134,22 @@ Example:
 
     taigaBiome.removeDecoration("GRASS")
 
+## addDicType
+
+Used to add a type to the BiomeDictionary for a biome. This is mainly used by other mods to keep tabs on biomes. You can specify what you want, but the default values can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L15).
+
+Example:
+
+    taigaBiome.addDicType("BEACH")
+
+## removeDicType
+
+Nearly identical to addDicType, but used to remove a type from the BiomeDictionary for a biome.
+
+Example:
+
+    taigaBiome.removeDicType("CONIFEROUS")
+
 ## setStage
 
 **This command only works with the 'Tweaker' object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next setStage will be applied on the specified stage. This resets to "FINISHED_LOAD" for every file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/script/ScriptCommandManager.java#L18).
