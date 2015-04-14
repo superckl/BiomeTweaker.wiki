@@ -126,6 +126,14 @@ Example:
 
     taigaBiome.removeAllSpawns("CREATURE")
 
+## removeDecoration
+
+This is used to remove decorations from a biome such as trees, flowers, lakes, and grass. It takes a String argument for the type. The valid values are: "BIG_SHROOM", "CACTUS, CLAY", "DEAD_BUSH", "LILYPAD", "FLOWERS", "GRASS", "LAKE", "PUMPKIN", "REED", "SAND", "SAND_PASS2", "SHROOM", "TREE", and "CUSTOM".
+
+Example:
+
+    taigaBiome.removeDecoration("GRASS")
+
 ## setStage
 
 **This command only works with the 'Tweaker' object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next setStage will be applied on the specified stage. This resets to "FINISHED_LOAD" for every file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/script/ScriptCommandManager.java#L18).
