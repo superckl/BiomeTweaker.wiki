@@ -6,6 +6,10 @@ Below is a quick reference for possible script object and commands.
 
 * [forAllBiomes()](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#forallbiomes) - Creates an object representing all registered biomes.
 
+* [forAllBiomesExcept(int ... biomeIDs)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#forallbiomesexcept) - Creates an object representing all biomes except the ids specified.
+
+* [forBiomesOfTypes(String ... types)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#forbiomesoftypes) - Creates an object representing biomes registered as one or more of the specified types.
+
 * [newBiomes(int ... biomeIDs, String type, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#newbiomes) - First creates biomes of the given IDs, and is then equivalent to "forBiomes".
 
 # Commands
