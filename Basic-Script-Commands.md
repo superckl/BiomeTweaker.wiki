@@ -6,7 +6,7 @@ The equals ('=') operator is used to define objects. The name of the object goes
 
     myObject = forAllBiomes()
 
-There are several possible assignments, outlined below. Each assignment may or may not take a certain number arguments to determine what exactly it is assigning.
+There are several possible assignments, outlined below. Each assignment may or may not take a certain number arguments to determine what exactly it is assigning. Note that when the object requires ids, you can either give integers such as 1, 2, 3, ...; you can specify a range of integer such as 5-10; or you can specify another biome object to merge.
 
 ## forBiomes
 
@@ -14,11 +14,29 @@ There are several possible assignments, outlined below. Each assignment may or m
 
     myBiomes = forBiomes(0, 20, 26, 156)
 
-This assignment tells the object 'myBiomes' that it is representing four biomes. In a Vanilla environment, these IDs correspond to Ocean, Extreme Hills Edge, Cold Beach, and Birch Hills Forest M, respectively. Now, whenever you refer to the object myBiomes, BiomeTweaker will know you are really referring to those biomes.
+This assignment tells the object 'myBiomes' that it is representing four biomes. In a Vanilla environment, these IDs correspond to Ocean, Extreme Hills Edge, Cold Beach, and Birch Hills Forest M, respectively. Now, whenever you refer to the object myBiomes, BiomeTweaker will know you are really referring to those biomes. We could also do something like the following:
+
+    otherBiomes = (myBiomes, 20-25)
+
+This takes all of the ids from the myBiomes object, and any id in the range 20-25 (inclusive) as it's biomes.
 
 ## forAllBiomes
 
 Again, 'forAllBiomes' does what you might expect. This assignment takes no arguments, and simply indicates that the object should represent all registered biomes. This is useful for applying universal tweaks. See the first example given.
+
+## forBiomesOfTypes
+
+This one represents biomes from entries in the BiomeDictionary. You can find the possible entries in the description for the 'removeDicType' command. You'll have to look in the output files to see a biome's dictionary types. Here is an example:
+
+    sandyWarmBiomes = forBiomesOfType("SANDY", "WARM")
+
+## forAllBiomesExcept
+
+This allows you to specify a blacklist of ids to not tweak, but tweak everything else. For instance:
+
+    everythingButTaiga = forAllBiomesExcept(5)
+
+You can specify any amount of ids here.
 
 ## newBiomes
 
