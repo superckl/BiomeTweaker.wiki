@@ -28,7 +28,7 @@ Again, 'forAllBiomes' does what you might expect. This assignment takes no argum
 
 This one represents biomes from entries in the BiomeDictionary. You can find the possible entries in the description for the 'removeDicType' command. You'll have to look in the output files to see a biome's dictionary types. Here is an example:
 
-    sandyWarmBiomes = forBiomesOfType("SANDY", "WARM")
+    sandyWarmBiomes = forBiomesOfTypes("SANDY", "WARM")
 
 ## forAllBiomesExcept
 
