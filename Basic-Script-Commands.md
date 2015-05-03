@@ -94,11 +94,17 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "topBlock" - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a String argument representing the block.
 
+* "topBlockMeta" - Used to set the metadata for the topBlock. Takes an integer between 0 and 15.
+
 * "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "actualFillerBlock" for the rest of the way to bedrock.
 
 * "actualFillerBlock" - Similar to fillerBlock, but controls what appears from bedrock up to about y=59. By default, this is set to "minecraft:stone".
 
+* "actualFillerBlockMeta" - Used to set the metadata for the actualFillerBlock. Takes an integer between 0 and 15.
+
 * "liquidFillerBlock" - This is used to set what liquid fills a biome. This defaults to "minecraft:water". Can be used to change oceans and rivers.
+
+* "liquidFillerBlockMeta" - Used to set the metadata for the liquidFillerBlock. Takes an integer between 0 and 15.
 
 * "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
@@ -115,6 +121,8 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 * "enableRain" - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
 * "enableSnow" - Like enableRain, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful is enableRain=true.
+
+* "xxxPerChunk" - This is used to set the generation density of features. The "xxx" means that there are multiple value that can be used. You can find the valid values [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/util/BiomeHelper.java#L209). The second argument must be a non-negative integer. Default for trees is usually around 10, others are usually 1-4. Most features generate in "patches", trees only generate one at a time. That is, setting flowers to 3 will generate 3 "patches" of flowers, while setting trees to 3 will generate 3 trees.
 
 Example:
 
