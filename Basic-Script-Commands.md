@@ -72,6 +72,8 @@ Example:
 
     subtract = subtractFrom(everythingButTaiga, myNewBiomes)
 
+## Tweaker
+
 There also exists a 'static' object called "Tweaker". This can always be used and does not need to be defined. Any commands that work on a biome object work with the Tweaker object, with the specification that you must specify the biome ID in each command. Example:
 
     Tweaker.set(27, "liquidFillerBlock", "minecraft"lava")
