@@ -12,6 +12,10 @@ Below is a quick reference for possible script object and commands.
 
 * [newBiomes(int ... biomeIDs, String type, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#newbiomes) - First creates biomes of the given IDs, and is then equivalent to "forBiomes".
 
+* [intersectionOf(int ... biomeIDs)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#intersectionof) - Creates an object representing all IDs shared by the passed objects.
+
+* [subtractFrom(int ... biomeIDs)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#subtractfrom) - Creates an object representing the first object passed with all subsequent objects subtracted from it.
+
 # Commands
 
 * [remove()](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#remove) - Used to remove the biomes from world generation.
