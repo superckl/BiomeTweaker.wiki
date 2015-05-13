@@ -52,6 +52,26 @@ Example:
 
     myNewBiomes = newBiomes(234, 252, 37, "WARM", 10)
 
+## intersectionOf
+
+This object can be used if you only wish do to changes to biomes that are common between objects. It takes any number of arguments, all of which must either be an id, id range, or another biome object.
+
+Example:
+
+    intersect = intersectionOf(myNewBiomes, sandyWarmBiomes)
+
+## subtractFrom
+
+This object is used to subtract biome objects from other objects. I'll leave it up to you to decide why you would want this.
+
+* The first argument is the object to be subtracted from.
+
+* All subsequent objects will be subtracted from the first argument. Any IDs that appear in these objects but not in the first object will be ignored.
+
+Example:
+
+    subtract = subtractFrom(everythingButTaiga, myNewBiomes)
+
 There also exists a 'static' object called "Tweaker". This can always be used and does not need to be defined. Any commands that work on a biome object work with the Tweaker object, with the specification that you must specify the biome ID in each command. Example:
 
     Tweaker.set(27, "liquidFillerBlock", "minecraft"lava")
@@ -125,6 +145,10 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 * "xxxPerChunk" - This is used to set the generation density of features. The "xxx" means that there are multiple value that can be used. You can find the valid values [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/util/BiomeHelper.java#L212). The second argument must be a non-negative integer. Default for trees is usually around 10, others are usually 1-4. Most features generate in "patches", trees only generate one at a time. That is, setting flowers to 3 will generate 3 "patches" of flowers, while setting trees to 3 will generate 3 trees. **You must set the application stage to "INIT" or earlier for this to have any effect.**
 
 * "genWeight" - Used to change the generation weight of biomes. The second argument must be a non-negative integer. Standard value for vanilla biomes is 10. Some thing like 1000 will cause the world to be almost entirely that biome.
+
+* "genVillages" - Used to set if villages can appear in biomes. The second parameter must be a boolean (true/false)
+
+* "isSpawnBiomes" - Used to set if biomes can be a valid spawn point for players. Second argument must be a boolean.
 
 Example:
 
