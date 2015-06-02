@@ -150,7 +150,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "genVillages" - Used to set if villages can appear in biomes. The second parameter must be a boolean (true/false)
 
-* "isSpawnBiomes" - Used to set if biomes can be a valid spawn point for players. Second argument must be a boolean.
+* "isSpawnBiome" - Used to set if biomes can be a valid spawn point for players. Second argument must be a boolean.
 
 Example:
 
