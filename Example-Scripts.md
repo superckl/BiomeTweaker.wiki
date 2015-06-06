@@ -1,6 +1,6 @@
 ## Crimson Biome (Sort of)
 
-Covered in the following Youtube video:
+**Changes in recent versions are not reflected in this script.** Covered in the following Youtube video:
 
 https://youtu.be/4EMEa07yKqw
 
