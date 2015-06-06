@@ -120,9 +120,9 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "actualFillerBlock" for the rest of the way to bedrock.
 
-* "actualFillerBlock" - *Changed in v1.0.* This is set to indicate what block should be considered as the filler, rather than the vanilla stone. If you set a genBlockRep for stone, you should use this to indicate that so that fillerBlock and topBlock replacement can still occur. Default is "minecraft:stone". Takes a string representation of a block.
+* "actualFillerBlock" - **Changed in v1.0.** This is set to indicate what block should be considered as the filler, rather than the vanilla stone. If you set a genBlockRep for stone, you should use this to indicate that so that fillerBlock and topBlock replacement can still occur. Default is "minecraft:stone". Takes a string representation of a block.
 
-* "liquidFillerBlock" - *Changed in v1.0.* Similar to actualFillerBlock, but used for liquids. Default is "minecraft:water".
+* "liquidFillerBlock" - **Changed in v1.0.** Similar to actualFillerBlock, but used for liquids. Default is "minecraft:water".
 
 * "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
@@ -199,6 +199,14 @@ Nearly identical to addDicType, but used to remove a type from the BiomeDictiona
 Example:
 
     taigaBiome.removeDicType("CONIFEROUS")
+
+## registerGenBlockRep
+
+A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and two optional arguments. First, a string for the block that should be replaced. Second, optionally an integer for the metadata to replace. If this is not provided, all metadata will be replaced. Third, a string for the block to replace with. Fourth, another integer for the metadata to replace with. If this is not provided, the metadata will be assumed to be 0.
+
+Example
+
+    taigaBiome.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
 
 ## setStage
 
