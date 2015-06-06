@@ -89,6 +89,14 @@ The remove commands removes the biomes from world generation. It takes not argum
 
     myBiomes.remove()
 
+## addToGeneration
+
+This command can be used to add a biome to generation. Some biomes (oceans, edge, mutated, desert, etc...) are hardcoded, and so their generation weights can not be configured. This can also be used to add biomes you have created to other generation types. This command takes two arguments. First, a string representing the type. See the create command for the possible values. Second, an integer for the generation weight. Usual weights are around 10.
+
+Example
+
+    taigaBiomes.addToGeneration("WARM", 10)
+
 ## addFlower & removeFlower
 
 Currently, these are essentially useless. These commands allow you to add blocks to Forge's flower collection for a biome, which isn't ever used by anything. The addFlower command takes three arguments, a String for the block, a non-negative integer for the block's metadata, and a non-negative integer for the flower's weight. The removeFlower commands does not take the weight argument. Example:
@@ -202,13 +210,6 @@ Example
 
     taigaBiome.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
 
-## addToGeneration
-
-This command can be used to add a biome to generation. Some biomes (oceans, edge, mutated, desert, etc...) are hardcoded, and so their generation weights can not be configured. This can also be used to add biomes you have created to other generation types. This command takes two arguments. First, a string representing the type. See the create command for the possible values. Second, an integer for the generation weight. Usual weights are around 10.
-
-Example
-
-    taigaBiomes.addToGeneration("WARM", 10)
 
 ## setStage
 
