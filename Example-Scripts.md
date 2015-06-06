@@ -60,6 +60,8 @@ hills.set("isSpawnBiome", true)
 hills.set("genWeight", 5000)
 ```
 
+![](https://i.imgur.com/4xQTAdy.png)
+
 ## Turning Taiga Into Nether
 
 Take the following script
