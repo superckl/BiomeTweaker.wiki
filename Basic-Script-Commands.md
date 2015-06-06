@@ -38,20 +38,6 @@ This allows you to specify a blacklist of ids to not tweak, but tweak everything
 
 You can specify any amount of ids here.
 
-## newBiomes
-
-Yet again, 'newBiomes' does what it sounds like it does. This assignment takes at least 3 arguments, but you can provide as many as you want - following a few rules.
-
-* The last argument must be a non-negative integer. This specifies the weight (how often they appear) of the biomes for world generation.
-
-* The second to last argument must be a String (of the form '"something"'). This specifies the biome type. A list of already established types can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L167), however you can really put anything you want here and a new type will be created.
-
-* The rest of the arguments must all be non-negative integers. These specify the biome IDs of the biomes that will be created. **Make sure these don't conflict with existing biomes.**
-
-Example:
-
-    myNewBiomes = newBiomes(234, 252, 37, "WARM", 10)
-
 ## intersectionOf
 
 This object can be used if you only wish do to changes to biomes that are common between objects. It takes any number of arguments, all of which must either be an id, id range, or another biome object.
@@ -88,6 +74,14 @@ In general, the period operator ('.') is used to operate on an object. Basically
     myBiomes.set("temperature", 0)
 
 This is telling the 'myBiomes' object (which should have been defined earlier) to set the temperature field to 0.
+
+## create
+
+This command is used to create new biomes. **This must be called before any other command if you are using an biome id that does not already exist.** It takes two arguments. First, a string. This specifies the biome type. A list of already established types can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L167), however you can really put anything you want here and a new type will be created. Second, an integer specifying the generation weight. Usual values are around 10.
+
+Example
+
+    newBiomes.create("COOL", 15)
 
 ## remove
 
