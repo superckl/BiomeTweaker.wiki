@@ -120,13 +120,9 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "actualFillerBlock" for the rest of the way to bedrock.
 
-* "actualFillerBlock" - Similar to fillerBlock, but controls what appears from bedrock up to about y=59. By default, this is set to "minecraft:stone".
+* "actualFillerBlock" - *Changed in v1.0.* This is set to indicate what block should be considered as the filler, rather than the vanilla stone. If you set a genBlockRep for stone, you should use this to indicate that so that fillerBlock and topBlock replacement can still occur. Default is "minecraft:stone". Takes a string representation of a block.
 
-* "actualFillerBlockMeta" - Used to set the metadata for the actualFillerBlock. Takes an integer between 0 and 15.
-
-* "liquidFillerBlock" - This is used to set what liquid fills a biome. This defaults to "minecraft:water". Can be used to change oceans and rivers.
-
-* "liquidFillerBlockMeta" - Used to set the metadata for the liquidFillerBlock. Takes an integer between 0 and 15.
+* "liquidFillerBlock" - *Changed in v1.0.* Similar to actualFillerBlock, but used for liquids. Default is "minecraft:water".
 
 * "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
