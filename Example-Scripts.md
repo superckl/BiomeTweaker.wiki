@@ -64,7 +64,7 @@ hills.set("genWeight", 5000)
 
 ## Turning Taiga Into Nether
 
-Take the following script
+**Changes in recent versions are not reflected in this script.** Take the following script
 
     taigaBiome = forBiomes(5)
     taigaBiome.removeAllSpawns("CREATURE")
