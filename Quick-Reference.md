@@ -10,15 +10,17 @@ Below is a quick reference for possible script object and commands.
 
 * [forBiomesOfTypes(String ... types)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#forbiomesoftypes) - Creates an object representing biomes registered as one or more of the specified types.
 
-* [newBiomes(int ... biomeIDs, String type, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#newbiomes) - First creates biomes of the given IDs, and is then equivalent to "forBiomes".
-
 * [intersectionOf(int ... biomeIDs)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#intersectionof) - Creates an object representing all IDs shared by the passed objects.
 
 * [subtractFrom(int ... biomeIDs)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#subtractfrom) - Creates an object representing the first object passed with all subsequent objects subtracted from it.
 
 # Commands
 
+* [create(String, type, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#create) - Used to create biomes.
+
 * [remove()](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#remove) - Used to remove the biomes from world generation.
+
+* [addToGeneration(String type, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addtogeneration) - Used to add biomes to world generation.
 
 * [addFlower(String block, int metadata, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addflower--removeflower) - Used to add a flower to Forge's registry for a biome.
 
@@ -39,3 +41,5 @@ Below is a quick reference for possible script object and commands.
 * [addDicType(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#adddictype) - Used to add a type to the BiomeDictionary.
 
 * [removeDicType(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removedictype) - Used to remove a type from the BiomeDictionary.
+
+* [registerGenBlockRep(String blockToReplace, int metadata (optional), String blockToPut, int metadata (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenblockrep) - Used to replace blocks at generation.
