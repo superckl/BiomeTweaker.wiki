@@ -77,7 +77,7 @@ This is telling the 'myBiomes' object (which should have been defined earlier) t
 
 ## create
 
-This command is used to create new biomes. **This must be called before any other command if you are using an biome id that does not already exist.** It takes two arguments. First, a string. This specifies the biome type. A list of already established types can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L167), however you can really put anything you want here and a new type will be created. Second, an integer specifying the generation weight. Usual values are around 10.
+This command is used to create new biomes. **This must be called before any other command if you are using biome ids that do not already exist.** It takes two arguments. First, a string. This specifies the biome type. A list of already established types can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L167), however you can really put anything you want here and a new type will be created. Second, an integer specifying the generation weight. Usual values are around 10.
 
 Example
 
