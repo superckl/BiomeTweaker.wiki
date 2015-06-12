@@ -18,8 +18,8 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 ## Known Bugs & Issues
 
-* You can't remove oceanic biomes. They are hardcoded into generation code. I'll look into this in the future.
+* You can't remove oceanic, edge, desert, or mutated biomes. They are hard-coded into the generation code.
 
-* Removing all biomes of a type may cause a crash. This isn't completely tested. You can find biomes and there types [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L37).
+* Removing all biomes of a type may cause a crash. You can find biomes and their types [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L37). If you add a biome to all generation types, you can remove *everything* else and avoid the crash. See the desert example script for adding a biome to all types.
 
 * The mod "Realistic World Generation" does not support BiomeTweaker's removal of biomes.
