@@ -192,7 +192,7 @@ This is used to remove features from a biome, such as dungeons, lakes, and anima
 
 Example:
 
- nether.removeFeature("NETHER_LAVA")
+    nether.removeFeature("NETHER_LAVA")
 
 ## addDicType
 
