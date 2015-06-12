@@ -186,6 +186,14 @@ Example:
 
     taigaBiome.removeDecoration("GRASS")
 
+## removeFeature
+
+This is used to remove features from a biome, such as dungeons, lakes, and animals. It takes a string argument for the type. Valid values are: "DUNGEON", "FIRE", "GLOWSTONE", "ICE", "LAKE", "LAVA", "NETHER_LAVA", "ANIMALS", and "CUSTOM".
+
+Example:
+
+ nether.removeFeature("NETHER_LAVA")
+
 ## addDicType
 
 Used to add a type to the BiomeDictionary for a biome. This is mainly used by other mods to keep tabs on biomes. You can specify what you want, but the default values can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L15).
