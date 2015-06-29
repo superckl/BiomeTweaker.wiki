@@ -222,6 +222,10 @@ Example
 
 **This command only works with the 'Tweaker' object.** This command will set the average size of biomes, measured in chunk radius. Takes up to two arguments. First, a positive byte for the radius (1-255). Second, optionally a String for the WorldType that should be affected. Vanilla options are "default", "flat", "largeBiomes", "amplified", and "default_1_1". Note that mods such as Biomes O' Plenty add their own WorldTypes that you can use as well. If no WorldType is specified, the size will be used for all types.
 
+Example:
+
+    Tweaker.setAverageBiomeSize(200, "largeBiomes")
+
 ## setStage
 
 **This command only works with the 'Tweaker' object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next setStage will be applied on the specified stage. This resets to "FINISHED_LOAD" for every file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/script/ScriptCommandManager.java#L18).
