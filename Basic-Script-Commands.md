@@ -218,6 +218,9 @@ Example
 
     taigaBiome.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
 
+## setAverageBiomeSize
+
+**This command only works with the 'Tweaker' object.** This command will set the average size of biomes, measured in chunk radius. Takes up to two arguments. First, a positive byte for the radius (1-255). Second, optionally a String for the WorldType that should be affected. Vanilla options are "default", "flat", "largeBiomes", "amplified", and "default_1_1". Note that mods such as Biomes O' Plenty add their own WorldTypes that you can use as well. If no WorldType is specified, the size will be used for all types.
 
 ## setStage
 
