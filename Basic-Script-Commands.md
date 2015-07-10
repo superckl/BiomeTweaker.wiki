@@ -180,7 +180,7 @@ Example:
 
 ## removeDecoration
 
-This is used to remove decorations from a biome such as trees, flowers, lakes, and grass. It takes a String argument for the type. The valid values are: "BIG_SHROOM", "CACTUS, CLAY", "DEAD_BUSH", "LILYPAD", "FLOWERS", "GRASS", "LAKE", "PUMPKIN", "REED", "SAND", "SAND_PASS2", "SHROOM", "TREE", and "CUSTOM".
+This is used to remove decorations from a biome such as trees, flowers, lakes, and grass. It takes a String argument for the type. The valid values are: "BIG_SHROOM", "CACTUS, CLAY", "DEAD_BUSH", "LILYPAD", "FLOWERS", "GRASS", "LAKE", "PUMPKIN", "REED", "SAND", "SAND_PASS2", "SHROOM", "TREE", and "CUSTOM". Note that "SAND_PASS2" is actually gravel.
 
 Example:
 
