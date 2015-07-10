@@ -85,7 +85,7 @@ Example
 
 ## remove
 
-The remove commands removes the biomes from world generation. It takes not arguments. See the [FAQ page](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-QA) for more information on the details of this. Example:
+The remove commands removes the biomes from world generation. It takes no arguments. See the [FAQ page](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-QA) for more information on the details of this. Example:
 
     myBiomes.remove()
 
