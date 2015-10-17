@@ -6,6 +6,12 @@ For this whole document, assume that
 allBiomes = forAllBiomes()
 ```
 
+### Replacement Lifecycle
+
+```
+Chunk Creation -> Stone Maps placed (Stone and Water) -> BT Block Replacement -> Biome Top and Filler Block placement -> Biome Decoration placement
+```
+
 # How Do I Replace Block X with Block Y?
 
 Let's assume you want to replace the Stone that generates naturally with Chiseled Sandstone. Blocks have something called a Block ID. They are strings that are in the format "owner:blockname". So, Stone is "minecraft:stone" and Sandstone is "minecraft:sandstone". This also applies for mods, but you'll have to look it up yourself. So, replacing Stone with Chiseled Sandstone can be done with
