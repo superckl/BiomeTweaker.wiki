@@ -34,7 +34,7 @@ There is no documentation on this yet. You're just so cool running the latest de
 
 # What's New in 2.0.152?
 
-So, you're one of those cool guys running the development builds? Well, you have another feature you should know about, *weighting*. That's right, you can have weighted block replacement. BiomeTweaker now supports having multiple different blocks to replace one block with. How does it work? When BiomeTweaker goes to perform block replacements, it will pull a random entry for that block. All you need to do is specify weights:
+So, you're one of those cool guys running the development builds? Well, you have another feature you should know about, *weighting*. That's right, you can have weighted block replacement. BiomeTweaker now supports having multiple different blocks to replace one block with. How does it work? When BiomeTweaker goes to perform block replacements, it will pull a random entry for that block. All you need to do is specify weights as the first argument:
 
 ```
 allBiomes.registerGenBlockRep(3, "minecraft:stone", "minecraft:sandstone", 1)
