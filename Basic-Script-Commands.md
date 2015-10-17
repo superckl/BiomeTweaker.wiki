@@ -120,9 +120,9 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * "topBlockMeta" - Used to set the metadata for the topBlock. Takes an integer between 0 and 15.
 
-* "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "actualFillerBlock" for the rest of the way to bedrock.
+* "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "registerGenBlockRep" for the rest of the way to bedrock.
 
-* "actualFillerBlock" - **Changed in v1.0.** This is set to indicate what block should be considered as the filler, rather than the vanilla stone. If you set a genBlockRep for stone, you should use this to indicate that so that fillerBlock and topBlock replacement can still occur. Default is "minecraft:stone". Takes a string representation of a block.
+* "actualFillerBlock" - **Changed in v1.0. This does not cause any replacements to happen. It's just a flag.** This is set to indicate what block should be considered as the filler, rather than the vanilla stone. If you set a genBlockRep for stone, you should use this to indicate that so that fillerBlock and topBlock replacement can still occur. Default is "minecraft:stone". Takes a string representation of a block.
 
 * "liquidFillerBlock" - **Changed in v1.0.** Similar to actualFillerBlock, but used for liquids. Default is "minecraft:water".
 
