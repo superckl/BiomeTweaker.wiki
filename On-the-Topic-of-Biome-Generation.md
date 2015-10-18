@@ -76,7 +76,7 @@ desert.addToGeneration("COOL", 2000)
 desert.addToGeneration("DESERT", 2000)
 desert.addToGeneration("ICY", 2000)
 ```
-See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addtogeneration) for more info on the command.
+If you aren't sure if a type is empty, just search your logs for "BiomeTweaker". It will let you know with a warning. See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addtogeneration) for more info on the command.
 
 ## Hardcoded Biomes
 
