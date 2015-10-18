@@ -77,3 +77,55 @@ desert.addToGeneration("DESERT", 2000)
 desert.addToGeneration("ICY", 2000)
 ```
 See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addtogeneration) for more info on the command.
+
+## Hardcoded Biomes
+
+Unfortunately, there are hardcoded biomes. Here's a few snippets to highlight them.
+```
+int desertIdx = BiomeManager.BiomeType.DESERT.ordinal();
+  
+if (p_i2122_4_ == WorldType.DEFAULT_1_1)
+{
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.desert, 10));
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.forest, 10));
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.extremeHills, 10));
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.swampland, 10));
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.plains, 10));
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.taiga, 10));
+}
+else
+{
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.desert, 30));
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.savanna, 20));
+    biomes[desertIdx].add(new BiomeEntry(BiomeGenBase.plains, 10));
+}
+```
+```
+if (this.nextInt(3) == 0)
+{
+    aint1[j1 + i1 * p_75904_3_] = BiomeGenBase.mesaPlateau.biomeID;
+}
+else
+{
+    aint1[j1 + i1 * p_75904_3_] = BiomeGenBase.mesaPlateau_F.biomeID;
+}
+```
+```
+if (l1 > 0)
+{
+    aint1[j1 + i1 * p_75904_3_] = BiomeGenBase.jungle.biomeID;
+}
+```
+```
+if (l1 > 0)
+{
+    aint1[j1 + i1 * p_75904_3_] = BiomeGenBase.megaTaiga.biomeID;
+}
+```
+```
+else
+{
+    aint1[j1 + i1 * p_75904_3_] = BiomeGenBase.mushroomIsland.biomeID;
+}
+```
+You don't understand how frustrated I am with this.
