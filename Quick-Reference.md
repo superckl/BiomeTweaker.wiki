@@ -42,4 +42,6 @@ Below is a quick reference for possible script object and commands.
 
 * [removeDicType(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removedictype) - Used to remove a type from the BiomeDictionary.
 
-* [registerGenBlockRep(String blockToReplace, int metadata (optional), String blockToPut, int metadata (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenblockrep) - Used to replace blocks at generation.
+* [registerGenBlockRep(int weight (optional), String blockToReplace, int metadata (optional), String blockToPut, int metadata (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenblockrep) - Used to replace blocks at generation.
+
+* [addActualFillerBlock(String block)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addactualfillerblock) - Used to add blocks to be considered instead of stone when placing top and filler blocks.
