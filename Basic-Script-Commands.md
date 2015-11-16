@@ -10,23 +10,23 @@ There are several possible assignments, outlined below. Each assignment may or m
 
 ## forBiomes
 
-'forBiomes' does what you might expect it to do. This assignment requires at least one positive integer argument, but may take as many as you want. These arguments are the biome IDs for the biomes you want the object to represent. Take, for example, the following assignment
+`forBiomes` does what you might expect it to do. This assignment requires at least one positive integer argument, but may take as many as you want. These arguments are the biome IDs for the biomes you want the object to represent. Take, for example, the following assignment
 
     myBiomes = forBiomes(0, 20, 26, 156)
 
-This assignment tells the object 'myBiomes' that it is representing four biomes. In a Vanilla environment, these IDs correspond to Ocean, Extreme Hills Edge, Cold Beach, and Birch Hills Forest M, respectively. Now, whenever you refer to the object myBiomes, BiomeTweaker will know you are really referring to those biomes. We could also do something like the following:
+This assignment tells the object `myBiomes` that it is representing four biomes. In a Vanilla environment, these IDs correspond to Ocean, Extreme Hills Edge, Cold Beach, and Birch Hills Forest M, respectively. Now, whenever you refer to the object `myBiomes`, BiomeTweaker will know you are really referring to those biomes. We could also do something like the following:
 
     otherBiomes = (myBiomes, 20-25)
 
-This takes all of the ids from the myBiomes object, and any id in the range 20-25 (inclusive) as it's biomes.
+This takes all of the ids from the `myBiomes` object, and any id in the range 20-25 (inclusive) as it's biomes.
 
 ## forAllBiomes
 
-Again, 'forAllBiomes' does what you might expect. This assignment takes no arguments, and simply indicates that the object should represent all registered biomes. This is useful for applying universal tweaks. See the first example given.
+Again, `forAllBiomes` does what you might expect. This assignment takes no arguments, and simply indicates that the object should represent all registered biomes. This is useful for applying universal tweaks. See the first example given.
 
 ## forBiomesOfTypes
 
-This one represents biomes from entries in the BiomeDictionary. You can find the possible entries in the description for the 'removeDicType' command. You'll have to look in the output files to see a biome's dictionary types. Here is an example:
+This one represents biomes from entries in the BiomeDictionary. You can find the possible entries in the description for the `removeDicType` command. You'll have to look in the output files to see a biome's dictionary types. Here is an example:
 
     sandyWarmBiomes = forBiomesOfTypes("SANDY", "WARM")
 
@@ -60,7 +60,7 @@ Example:
 
 ## Tweaker
 
-There also exists a 'static' object called "Tweaker". This can always be used and does not need to be defined. Any commands that work on a biome object work with the Tweaker object, with the specification that you must specify the biome ID in each command. Example:
+There also exists a 'static' object called `Tweaker`. This can always be used and does not need to be defined. Any commands that work on a biome object work with the Tweaker object, with the specification that you must specify the biome ID in each command. Example:
 
     Tweaker.set(27, "liquidFillerBlock", "minecraft"lava")
 
@@ -73,7 +73,7 @@ In general, the period operator ('.') is used to operate on an object. Basically
 
     myBiomes.set("temperature", 0)
 
-This is telling the 'myBiomes' object (which should have been defined earlier) to set the temperature field to 0.
+This is telling the `myBiomes` object (which should have been defined earlier) to set the temperature field to 0.
 
 ## create
 
@@ -99,7 +99,7 @@ Example
 
 ## addFlower & removeFlower
 
-Currently, these are essentially useless. These commands allow you to add blocks to Forge's flower collection for a biome, which isn't ever used by anything. The addFlower command takes three arguments, a String for the block, a non-negative integer for the block's metadata, and a non-negative integer for the flower's weight. The removeFlower commands does not take the weight argument. Example:
+Currently, these are essentially useless. These commands allow you to add blocks to Forge's flower collection for a biome, which isn't ever used by anything. The `addFlower` command takes three arguments, a String for the block, a non-negative integer for the block's metadata, and a non-negative integer for the flower's weight. The `removeFlower` commands does not take the weight argument. Example:
 
     myBiomes.addFlower("minecraft:yellow_flower", 0, 10)
     myBiomes.removeFlower("minecraft:yellow_flower", 0)
@@ -118,13 +118,13 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"topBlock"** - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a String argument representing the block.
 
-* **"topBlockMeta"** - Used to set the metadata for the topBlock. Takes an integer between 0 and 15.
+* **"topBlockMeta"** - Used to set the metadata for the `topBlock`. Takes an integer between 0 and 15.
 
-* **"fillerBlock"** - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "registerGenBlockRep" for the rest of the way to bedrock.
+* **"fillerBlock"** - Like `topBlock`, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use `registerGenBlockRep` for the rest of the way to bedrock.
 
-* **"fillerBlockMeta"** - Used to set the metadata for the fillerBlock. Takes an integer between 0 and 15.
+* **"fillerBlockMeta"** - Used to set the metadata for the `fillerBlock`. Takes an integer between 0 and 15.
 
-* **"liquidFillerBlock"** - **Changed in v1.0.** Similar to actualFillerBlock, but used for liquids. Default is "minecraft:water".
+* **"liquidFillerBlock"** - **Changed in v1.0.** Similar to `actualFillerBlock`, but used for liquids (mainly in the oceans). Default is "minecraft:water".
 
 * **"temperature"** - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
@@ -140,7 +140,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"enableRain"** - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
-* **"enableSnow"** - Like enableRain, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful is enableRain=true.
+* **"enableSnow"** - Like `enableRain`, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful if `enableRain` is true.
 
 * **"xxxPerChunk"** - This is used to set the generation density of features. The "xxx" means that there are multiple value that can be used. You can find the valid values [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/util/BiomeHelper.java#L230). The second argument must be a non-negative integer. Default for trees is usually around 10, others are usually 1-4. Most features generate in "patches", trees only generate one at a time. That is, setting flowers to 3 will generate 3 "patches" of flowers, while setting trees to 3 will generate 3 trees. **You must set the application stage to "INIT" or earlier for this to have any effect.**
 
@@ -168,7 +168,7 @@ Example:
 
 ## removeSpawn
 
-Used to remove an entity from a biome's spawn list. It takes a String argument for the Entity class and a String argument for the type. See addSpawn for possible types.
+Used to remove an entity from a biome's spawn list. It takes a String argument for the Entity class and a String argument for the type. See the `addSpawn` command for possible types.
 
 Example:
 
@@ -208,7 +208,7 @@ Example:
 
 ## removeDicType
 
-Nearly identical to addDicType, but used to remove a type from the BiomeDictionary for a biome.
+Nearly identical to `addDicType`, but used to remove a type from the BiomeDictionary for a biome.
 
 Example:
 
@@ -232,7 +232,7 @@ Example
 
 ## setAverageBiomeSize
 
-**This command only works with the 'Tweaker' object.** This command will set the average size of biomes, measured in chunk radius. Takes up to two arguments. First, optionally a String for the WorldType that should be affected. Vanilla options are "default", "flat", "largeBiomes", "amplified", and "default_1_1". Note that mods such as Biomes O' Plenty add their own WorldTypes that you can use as well. If no WorldType is specified, the size will be used for all types. Second, a positive byte for the radius (1-127). By default, this is 4 for "default" and 6 for "largeBiomes".
+**This command only works with the `Tweaker` object.** This command will set the average size of biomes, measured in chunk radius. Takes up to two arguments. First, optionally a String for the WorldType that should be affected. Vanilla options are "default", "flat", "largeBiomes", "amplified", and "default_1_1". Note that mods such as Biomes O' Plenty add their own WorldTypes that you can use as well. If no WorldType is specified, the size will be used for all types. Second, a positive byte for the radius (1-127). By default, this is 4 for "default" and 6 for "largeBiomes".
 
 Example:
 
@@ -240,7 +240,7 @@ Example:
 
 ## setStage
 
-**This command only works with the 'Tweaker' object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next setStage will be applied on the specified stage. This resets to "FINISHED_LOAD" for every file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/api/superscript/ScriptCommandManager.java#L17).
+**This command only works with the `Tweaker` object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next `setStage` will be applied on the specified stage. This resets to "FINISHED_LOAD" for every file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/api/superscript/ScriptCommandManager.java#L17).
 
 Example:
 
