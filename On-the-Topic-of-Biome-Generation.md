@@ -7,7 +7,7 @@ desert.addToGeneration("COOL", 2000)
 desert.addToGeneration("DESERT", 2000)
 desert.addToGeneration("ICY", 2000)
 ```
-Or you could just use the 'registerGenBiomeRep' command in the latest development builds.
+Or you could just use the `registerGenBiomeRep` command in the latest development builds.
 
 For this whole document, assume that
 
