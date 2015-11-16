@@ -108,47 +108,51 @@ Currently, these are essentially useless. These commands allow you to add blocks
 
 This is by far the most useful command, allowing you to tweak nearly every setting of a biome. This command takes two arguments. The first argument is a String to determine what value is set, and the second is what to set that value to. The type for the second argument depends on the first argument. Possible first argument are given below.
 
-* "name" - This will set the name of biome, usually displayed in the f3 debug display. The second argument must be a String.
+* **"name"** - This will set the name of biome, usually displayed in the f3 debug display. The second argument must be a String.
 
-* "color" - This sets the color field for the biome. I really don't know what this does. It takes an integer value that represents a standard RGB hex value.
+* **"color"** - This sets the color field for the biome. I really don't know what this does. It takes an integer value that represents a standard RGB hex value.
 
-* "height" - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. However, this is fairly loose. The actual height experienced may vary. It takes a float argument, can be negative. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
+* **"height"** - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. However, this is fairly loose. The actual height experienced may vary. It takes a float argument, can be negative. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
 
-* "heightVariation" - This determines how far the land generation will stray from the root height on average. Seems to be multiplied by 32 when generating, but more extreme values have been experienced. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
+* **"heightVariation"** - This determines how far the land generation will stray from the root height on average. Seems to be multiplied by 32 when generating, but more extreme values have been experienced. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
 
-* "topBlock" - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a String argument representing the block.
+* **"topBlock"** - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a String argument representing the block.
 
-* "topBlockMeta" - Used to set the metadata for the topBlock. Takes an integer between 0 and 15.
+* **"topBlockMeta"** - Used to set the metadata for the topBlock. Takes an integer between 0 and 15.
 
-* "fillerBlock" - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "registerGenBlockRep" for the rest of the way to bedrock.
+* **"fillerBlock"** - Like topBlock, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use "registerGenBlockRep" for the rest of the way to bedrock.
 
-* "actualFillerBlock" - **Changed in v1.0. This does not cause any replacements to happen. It's just a flag.** This is set to indicate what block should be considered as the filler, rather than the vanilla stone. If you set a genBlockRep for stone, you should use this to indicate that so that fillerBlock and topBlock replacement can still occur. Default is "minecraft:stone". Takes a string representation of a block.
+* **"fillerBlockMeta"** - Used to set the metadata for the fillerBlock. Takes an integer between 0 and 15.
 
-* "liquidFillerBlock" - **Changed in v1.0.** Similar to actualFillerBlock, but used for liquids. Default is "minecraft:water".
+* **"liquidFillerBlock"** - **Changed in v1.0.** Similar to actualFillerBlock, but used for liquids. Default is "minecraft:water".
 
-* "temperature" - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
+* **"temperature"** - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
-* "humidity" - I'm not entirely certain what this does, haven't tested enough, although it seems to factor into a biome's foliage color along with temperature. Second argument is float.
+* **"humidity"** - I'm not entirely certain what this does, haven't tested enough, although it seems to factor into a biome's foliage color along with temperature. Second argument is float.
 
-* "waterTint" - Again, not entirely sure. Probably takes a integer representation of a RGB hex value. Apparently applied to water color as a multiplier? Will test.
+* **"waterTint"** - Again, not entirely sure. Probably takes a integer representation of a RGB hex value. Apparently applied to water color as a multiplier? Will test.
 
-* "grassColor" - Sets the color of grass and tall grass. Takes an integer representation of an RGB hex value.
+* **"grassColor"** - Sets the color of grass and tall grass. Takes an integer representation of an RGB hex value.
 
-* "foliageColor" - Sets the color of trees and vines. Takes an integer representation of an RGB hex value.
+* **"foliageColor"** - Sets the color of trees and vines. Takes an integer representation of an RGB hex value.
 
-* "waterColor" - Added to the water color as a "tint". Takes an integer representation of an RGB hex value.
+* **"waterColor"** - Added to the water color as a "tint". Takes an integer representation of an RGB hex value.
 
-* "enableRain" - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
+* **"enableRain"** - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
-* "enableSnow" - Like enableRain, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful is enableRain=true.
+* **"enableSnow"** - Like enableRain, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful is enableRain=true.
 
-* "xxxPerChunk" - This is used to set the generation density of features. The "xxx" means that there are multiple value that can be used. You can find the valid values [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/util/BiomeHelper.java#L230). The second argument must be a non-negative integer. Default for trees is usually around 10, others are usually 1-4. Most features generate in "patches", trees only generate one at a time. That is, setting flowers to 3 will generate 3 "patches" of flowers, while setting trees to 3 will generate 3 trees. **You must set the application stage to "INIT" or earlier for this to have any effect.**
+* **"xxxPerChunk"** - This is used to set the generation density of features. The "xxx" means that there are multiple value that can be used. You can find the valid values [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/util/BiomeHelper.java#L230). The second argument must be a non-negative integer. Default for trees is usually around 10, others are usually 1-4. Most features generate in "patches", trees only generate one at a time. That is, setting flowers to 3 will generate 3 "patches" of flowers, while setting trees to 3 will generate 3 trees. **You must set the application stage to "INIT" or earlier for this to have any effect.**
 
-* "genWeight" - Used to change the generation weight of biomes. The second argument must be a non-negative integer. Standard value for vanilla biomes is 10. Some thing like 1000 will cause the world to be almost entirely that biome.
+* **"genWeight"** - Used to change the generation weight of biomes. The second argument must be a non-negative integer. Standard value for vanilla biomes is 10. Some thing like 1000 will cause the world to be almost entirely that biome.
 
-* "genVillages" - Used to set if villages can appear in biomes. The second parameter must be a boolean (true/false)
+* **"genVillages"** - Used to set if villages can appear in biomes. The second parameter must be a boolean (true/false)
 
-* "isSpawnBiome" - Used to set if biomes can be a valid spawn point for players. Second argument must be a boolean.
+* **"genStrongholds"** - Used to set of strongholds can appear in biomes. The second parameter must be a boolean (true/false)
+
+* **"isSpawnBiome"** - Used to set if biomes can be a valid spawn point for players. Second argument must be a boolean.
+
+* **"contiguousReplacement"** - If set to true, BiomeTweaker will attempt to keep block replacements consistent across contiguous biome areas. (Only useful if you have more than one replacement for the same block.)
 
 Example:
 
@@ -212,11 +216,19 @@ Example:
 
 ## registerGenBlockRep
 
-A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and two optional arguments. First, a string for the block that should be replaced. Second, optionally an integer for the metadata to replace. If this is not provided, all metadata will be replaced. Third, a string for the block to replace with. Fourth, another integer for the metadata to replace with. If this is not provided, the metadata will be assumed to be 0.
+A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and three optional arguments. First, optionally, a weight. If there are multiple replacements registered for the same block, you can specify a selection weight here. If none is specified, it will default to 1. Second, a string for the block that should be replaced. Third, optionally an integer for the metadata to replace. If this is not provided, all metadata will be replaced. Fourth, a string for the block to replace with. Fifth, another integer for the metadata to replace with. If this is not provided, the metadata will be assumed to be 0.
 
 Example
 
     taigaBiome.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
+
+## addActualFillerBlock
+
+This command replaces the previous `actualFillerBlock` option in the `set` command. This is set to indicate what blocks should be considered as the filler, rather than just vanilla stone. Since you can now have several weighted options to replace one block, there may be more than one actual filler block. This command simply takes a String representation of a block.
+
+Example
+
+    taigaBiome.addActualFillerBlock("minecraft:sandstone")
 
 ## setAverageBiomeSize
 
