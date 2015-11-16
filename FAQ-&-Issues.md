@@ -6,7 +6,7 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 * Script commands are run in the order you type them. If a script command comes before another one in your script file, it will be run before the other one.
 
-* BiomeTweaker heavily uses ASM to modify the BiomeGenBase class. This is required for "actualFillerBlock" setting to be a thing. This may not work with some modded biomes if they completely override the appropriate method. Submit an issue in such cases.
+* BiomeTweaker heavily uses ASM to modify the BiomeGenBase class. This is required for a few settings to be a thing. This may not work with some modded biomes if they completely override the appropriate method. Submit an issue in such cases.
 
 * Biome IDs are always non-negative. This means if you provide a negative ID, bad things will happen (except for -1, for reasons. Still, only use non-negative ones). The IDs must be less than 256, or bad things will happen.
 
@@ -18,7 +18,7 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 ## Known Bugs & Issues
 
-* You can't remove oceanic, edge, desert, or mutated biomes. They are hard-coded into the generation code.
+* You can't remove oceanic, edge, desert, or mutated biomes. They are hard-coded into the generation code. Replace them instead.
 
 * Removing all biomes of a type may cause a crash. You can find biomes and their types [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L37). If you add a biome to all generation types, you can remove *everything* else and avoid the crash. See the desert example script for adding a biome to all types.
 
@@ -28,4 +28,4 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 * Some biomes such as mesa have hard-coded generation blocks, and changing them will cause cave, ravine, etc.. generation to derp out.
 
-* Some biomes such as mesa set some block's metadata, and this metadata does not go away when changing generation blocks. e.g. setting the fillerBlock to sandstone in a mesa will generation creeper-faced sandstone.
+* Some biomes such as Mesa set some block's metadata, and this metadata does not go away when changing generation blocks. e.g. setting the `fillerBlock` to sandstone in a mesa will generation creeper-faced sandstone.
