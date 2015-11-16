@@ -11,17 +11,17 @@ Or you could just use the 'registerGenBiomeRep' command in the latest developmen
 
 For this whole document, assume that
 
-```
-allBiomes = forAllBiomes()
-```
+
+    allBiomes = forAllBiomes()
+
 
 # The Basics
 
 ### Replacement Lifecycle
 
-```
-Chunk Creation -> Biome Maps created (from BiomeManager) -> Stone Maps placed (Stone and Water)-> BT Biome Replacement
-```
+
+    Chunk Creation -> Biome Maps created (from BiomeManager) -> Stone Maps placed (Stone and Water)-> BT Biome Replacement
+
 
 ## How do I Remove Biome X from Generation?
 
@@ -53,9 +53,9 @@ But, there's another issue. The Stone Maps are placed before BiomeTweaker can re
 ## Why Does Removing too Many Biome Cause a Crash? Can I Fix it?
 
 If you try doing something similar to this
-```
-allBiomes.remove()
-```
+
+    allBiomes.remove()
+
 Minecraft will crash with a stacktrace similar to this
 ```
 java.lang.ArithmeticException: / by zero
