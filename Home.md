@@ -7,6 +7,6 @@ Welcome to the BiomeTweaker wiki! Here you will find documentation on what Biome
 * [Commands](https://github.com/superckl/BiomeTweaker/wiki/Commands)
 * [Example Scripts](https://github.com/superckl/BiomeTweaker/wiki/Example-Scripts)
 * [On the Topic of Biome Generation](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Biome-Generation)
-* [On the Topic of Block Replacements](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Block-Replacement)
+* [On the Topic of Block Replacement](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Block-Replacement)
 
 If you have a question that isn't covered here, you can either tweet at [me on Twitter](https://twitter.com/superckl).
