@@ -28,17 +28,11 @@ See the [the official documentation](https://github.com/superckl/BiomeTweaker/wi
 
 That's because Minecraft looks for Stone when placing down top and filler blocks. They aren't placed on top of the stone, the top layer of stone is actually replaced. If, you for instance, replaced all the stone with sandstone, Minecraft won't see any Stone to replace. To remedy this, you need to tell BiomeTweaker to tell Minecraft the block has changed.
 
-**In 1.2.128**
-
-    allBiomes.set("actualFillerBlock", "minecraft:sandstone")
-
-See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) for more info on the command.
-
 **In 2.0.152+**
 
-   allBiomes.addActualFillerBlock("minecraft:sandstone")
+    allBiomes.addActualFillerBlock("minecraft:sandstone")
 
-There is no documentation on this yet. You're just so cool running the latest development builds, aren't you?
+See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) for more info on the command.
 
 # What's New in 2.0.152?
 
