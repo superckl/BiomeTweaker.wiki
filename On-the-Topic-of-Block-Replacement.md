@@ -2,15 +2,15 @@ So, here's the deal. I've been getting a lot of bug reports that are actually ju
 
 For this whole document, assume that
 
-```
-allBiomes = forAllBiomes()
-```
+
+    allBiomes = forAllBiomes()
+
 
 ### Replacement Lifecycle
 
-```
-Chunk Creation -> Stone Maps placed (Stone and Water) -> BT Block Replacement -> Biome Top and Filler Block placement -> Biome Decoration placement
-```
+
+    Chunk Creation -> Stone Maps placed (Stone and Water) -> BT Block Replacement -> Biome Top and Filler Block placement -> Biome Decoration placement
+
 
 That means you can't use block replacements to replace top and filler blocks. Use the `set` command instead, you silly person.
 
@@ -18,9 +18,9 @@ That means you can't use block replacements to replace top and filler blocks. Us
 
 Let's assume you want to replace the Stone that generates naturally with Chiseled Sandstone. Blocks have something called a Block ID. They are strings that are in the format "owner:blockname". So, Stone is "minecraft:stone" and Sandstone is "minecraft:sandstone". This also applies for mods, but you'll have to look it up yourself. So, replacing Stone with Chiseled Sandstone can be done with
 
-```
-allBiomes.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
-```
+
+    allBiomes.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
+
 
 See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenblockrep) for more info on the command.
 
@@ -29,29 +29,29 @@ See the [the official documentation](https://github.com/superckl/BiomeTweaker/wi
 That's because Minecraft looks for Stone when placing down top and filler blocks. They aren't placed on top of the stone, the top layer of stone is actually replaced. If, you for instance, replaced all the stone with sandstone, Minecraft won't see any Stone to replace. To remedy this, you need to tell BiomeTweaker to tell Minecraft the block has changed.
 
 **In 1.2.128**
-```
-allBiomes.set("actualFillerBlock", "minecraft:sandstone")
-```
+
+    allBiomes.set("actualFillerBlock", "minecraft:sandstone")
+
 See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) for more info on the command.
 
 **In 2.0.152+**
-```
-allBiomes.addActualFillerBlock("minecraft:sandstone")
-```
+
+   allBiomes.addActualFillerBlock("minecraft:sandstone")
+
 There is no documentation on this yet. You're just so cool running the latest development builds, aren't you?
 
 # What's New in 2.0.152?
 
-So, you're one of those cool guys running the development builds? Well, you have another feature you should know about, *weighting*. That's right, you can have weighted block replacement. BiomeTweaker now supports having multiple different blocks to replace one block with. How does it work? When BiomeTweaker goes to perform block replacements, it will pull a random entry for that block. All you need to do is specify weights as the first argument:
+With v2.0.152 and later, you have another feature you should know about, *weighting*. That's right, you can have weighted block replacement. BiomeTweaker now supports having multiple different blocks to replace one block with. How does it work? When BiomeTweaker goes to perform block replacements, it will pull a random entry for that block. All you need to do is specify weights as the first argument:
 
 ```
 allBiomes.registerGenBlockRep(3, "minecraft:stone", "minecraft:sandstone", 1)
 allBiomes.registerGenBlockRep(6, "minecraft:stone", "minecraft:sandstone")
 allBiomes.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 2)
 ```
-If you don't specify a weight, it will default to 1. Now that new 'addActualFillerBlock' command makes sense, huh? You could have multiple blocks you want to be considered instead of Stone. The entry that gets picked will be held for the entire chunk. But, this poses a problem. What if you don't want your world to look like a 5-year-old's bad art project? BiomeTweaker has just the thing for you:
 
-```
-allBiomes.set("contiguousReplacement", true)
-```
+If you don't specify a weight, it will default to 1. Now that new `addActualFillerBlock` command makes sense, huh? You could have multiple blocks you want to be considered instead of Stone. The entry that gets picked will be held for the entire chunk. But, this poses a problem. What if you don't want your world to look like a 5-year-old's bad art project? BiomeTweaker has just the thing for you:
+
+    allBiomes.set("contiguousReplacement", true)
+
 Now BiomeTweaker will carry over the picked entry for all connected chunks of the same biome. Independent swathes of the biome can have separate blocks, but each swathe will have a contiguous replacement.
