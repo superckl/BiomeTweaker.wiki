@@ -36,6 +36,8 @@ Below is a quick reference for possible script object and commands.
 
 * [setStage(String stage)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setstage) - **Only works with the 'Tweaker' object.** Used to set tweak application stage.
 
+* [setAverageBiomeSize(int size)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setaveragebiomesize) - Used to set the average size of biomes.
+
 * [removeDecoration(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removedecoration) - Used to remove decoration from a biome.
 
 * [addDicType(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#adddictype) - Used to add a type to the BiomeDictionary.
