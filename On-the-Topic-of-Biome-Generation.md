@@ -46,7 +46,7 @@ biome2 = forBiomes(2)
 biome2.registerGenBiomeRep(10)
 ```
 
-See [the wiki](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenbiomerep) for more information on this command.
+See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenbiomerep) for more information on this command.
 
 # Let's Get Technical
 
