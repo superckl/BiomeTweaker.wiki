@@ -46,4 +46,6 @@ Below is a quick reference for possible script object and commands.
 
 * [registerGenBlockRep(int weight (optional), String blockToReplace, int metadata (optional), String blockToPut, int metadata (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenblockrep) - Used to replace blocks at generation.
 
+* [registerGenBiomeRep(int biome)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenbiomerep) - Used to replace biomes at generation.
+
 * [addActualFillerBlock(String block)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addactualfillerblock) - Used to add blocks to be considered instead of stone when placing top and filler blocks.
