@@ -153,6 +153,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 * **"isSpawnBiome"** - Used to set if biomes can be a valid spawn point for players. Second argument must be a boolean.
 
 * **"contiguousReplacement"** - If set to true, BiomeTweaker will attempt to keep block replacements consistent across contiguous biome areas. (Only useful if you have more than one replacement for the same block.)
+* **"genTallPlants"** - If set to false, plants such as sunflowers and double tall grass won't generate. **This is a global tweak, affecting all biomes.**
 
 Example:
 
