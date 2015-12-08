@@ -46,7 +46,7 @@ biome2 = forBiomes(2)
 biome2.registerGenBiomeRep(10)
 ```
 
-But, there's another issue. The Stone Maps are placed before BiomeTweaker can replace biome. That means that the new biome will have the height settings of the previous biome. To fix this, you simply need to set the height settings of the biome you are replacing to the height settings of the new biome. See [this issue](https://github.com/superckl/BiomeTweaker/issues/32) for more information on this command.
+See [the wiki](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenbiomerep) for more information on this command.
 
 # Let's Get Technical
 
