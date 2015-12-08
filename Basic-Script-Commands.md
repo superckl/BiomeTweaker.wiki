@@ -222,6 +222,15 @@ Example
 
     taigaBiome.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
 
+## registerGenBiomeRep
+
+Another very powerful command that lets you replace biomes. This is mainly useful for removing those pesky hard-coded biomes. It takes only one argument, the biome to replace with.
+
+Example
+
+
+    taigaBioma.registerGenBiomeRep(2)
+
 ## addActualFillerBlock
 
 This command replaces the previous `actualFillerBlock` option in the `set` command. This is set to indicate what blocks should be considered as the filler, rather than just vanilla stone. Since you can now have several weighted options to replace one block, there may be more than one actual filler block. This command simply takes a String representation of a block.
