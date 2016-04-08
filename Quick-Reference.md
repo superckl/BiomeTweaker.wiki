@@ -48,4 +48,4 @@ Below is a quick reference for possible script object and commands.
 
 * [registerGenBiomeRep(int biome)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenbiomerep) - Used to replace biomes at generation.
 
-* [addActualFillerBlock(String block)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addactualfillerblock) - Used to add blocks to be considered instead of stone when placing top and filler blocks.
+* [addActualFillerBlock(String block, int metadata (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addactualfillerblock) - Used to add blocks to be considered instead of stone when placing top and filler blocks.
