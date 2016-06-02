@@ -29,3 +29,5 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 * Some biomes such as mesa have hard-coded generation blocks, and changing them will cause cave, ravine, etc.. generation to derp out.
 
 * Some biomes such as Mesa set some block's metadata, and this metadata does not go away when changing generation blocks. e.g. setting the `fillerBlock` to sandstone in a mesa will generation creeper-faced sandstone.
+
+* When using BiomeTweaker with Biomes O' Plenty, make sure to read [this post](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2524489-realistic-terrain-generation-rtg-realistic-biomes?page=75#c1489) on mushroom biomes. 
