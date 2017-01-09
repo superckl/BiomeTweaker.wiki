@@ -50,7 +50,7 @@ See the [the official documentation](https://github.com/superckl/BiomeTweaker/wi
 
 # Let's Get Technical
 
-## Why Does Removing too Many Biome Cause a Crash? Can I Fix it?
+## Why Does Removing too Many Biomes Cause a Crash? Can I Fix it?
 
 If you try doing something similar to this
 
