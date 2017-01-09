@@ -269,7 +269,7 @@ Example:
 
     Tweaker.setStage("PRE_INIT")
 
-# Biome O' Plenty (BOP) Integration
+# Biomes O' Plenty (BOP) Integration
 
 BiomeTweaker offers several modified commands to allow tweaking biomes while using the Biomes O' Plenty world type. There are also a few commands to allow some BOP biomes to generate properly in a non-BOP world.
 
