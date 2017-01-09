@@ -1,6 +1,6 @@
 ## TL;DR
 
-There are four types biomes can have in the manager. If you remove all the biomes of one type, Vanilla generation will crash. If you remove a lot of biomes, make sure BiomeTweaker doesn't warn you that it will crash. If it does, you need to add at least one biome to each empty type. E.g.
+There are four types of biomes you can have in the manager. If you remove all the biomes of one type, Vanilla generation will crash. If you remove a lot of biomes, make sure BiomeTweaker doesn't warn you that it will crash. If it does, you need to add at least one biome to each empty type. E.g.
 ```
 desert.addToGeneration("WARM", 2000)
 desert.addToGeneration("COOL", 2000)
