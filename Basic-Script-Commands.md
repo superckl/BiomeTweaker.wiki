@@ -85,7 +85,9 @@ Example
 
 ## remove
 
-The remove commands removes the biomes from world generation. It takes no arguments. See the [FAQ page](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-Issues) for more information on the details of this. Example:
+The remove commands removes the biomes from world generation. It takes no arguments. See the [FAQ page](https://github.com/superckl/BiomeTweaker/wiki/FAQ-&-Issues) for more information on the details of this. 
+
+Example:
 
     myBiomes.remove()
 
@@ -266,3 +268,47 @@ Example:
 Example:
 
     Tweaker.setStage("PRE_INIT")
+
+# Biome O' Plenty (BOP) Integration
+
+BiomeTweaker offers several modified commands to allow tweaking biomes while using the Biomes O' Plenty world type. There are also a few commands to allow some BOP biomes to generate properly in a non-BOP world.
+
+## removeExcludedBOPWorldType
+
+**This command only works with the `Tweaker` object.** All you need to know is this will cause the BOP decorator to run on world types other than BOP's. Use this if you plan to add BOP biomes to a non-BOP world (not recommended). Takes a String argument. A list of world types can be found here: http://minecraft.gamepedia.com/World_type
+
+Example:
+
+    Tweaker.removeExcludedBOPWorldType("default")
+
+## addExcludedBOPWorldType
+
+**This command only works with the `Tweaker` object.** Nearly the same as `removeExcludedBOPWorldType`, except it will cause BOP's decorator to not run on the given world type.
+
+Example:
+
+    Tweaker.addExcludedBOPWorldType("BIOMESOP")
+
+## addToGenerationBOP
+
+This command is identical to [addToGeneration](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addtogeneration), except it adds the biome to BOP's generation system. This will cause the biome to appear in the BOP world type. A list of BOP climate types can be found [here](https://github.com/Glitchfiend/BiomesOPlenty/blob/BOP-1.11.x-6.0.x/src/main/java/biomesoplenty/api/enums/BOPClimates.java#L13).
+
+Example
+
+    taigaBiomes.addToGenerationBOP("TROPICAL", 10)
+
+## removeBOP
+
+This command is identical to [remove](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#remove), except it removes the biome from BOP's generation system. This will cause the biome to no longer appear in the BOP world type.
+
+Example:
+
+    myBiomes.removeBOP()
+
+## removeGeneratorBOP
+
+This command is identical to [removeFeature](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removeFeature), except it removes the generator from BOP's decoration generation system. This will cause the generator to no longer appear in the BOP world type for this biome. Generator names can be found in the output files.
+
+Example:
+
+    nether.removeGeneratorBOP("trees")
