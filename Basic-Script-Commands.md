@@ -305,6 +305,22 @@ Example:
 
     myBiomes.removeBOP()
 
+## addSubBiomeBOP
+
+This command will register a biome as a subbiome of another BOP biome. If you don't know what that means, look it up in the BOP documentation. Takes biomes as the argument.
+
+Example
+
+    myBiomes.addSubBiomeBOP(35)
+
+## removeSubBiomeBOP
+
+Identical to `addSubBiomeBOP` but unregisters a biome as a subbiome. Does nothing if it is not a subbiome. Takes biomes as the argument.
+
+Example
+
+    myBiomes.removeSubBiomeBOP(35)
+
 ## removeGeneratorBOP
 
 This command is identical to [removeFeature](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removeFeature), except it removes the generator from BOP's decoration generation system. This will cause the generator to no longer appear in the BOP world type for this biome. Generator names can be found in the output files.
