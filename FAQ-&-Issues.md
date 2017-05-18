@@ -22,8 +22,6 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 * Removing all biomes of a type may cause a crash. You can find biomes and their types [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L37). If you add a biome to all generation types, you can remove *everything* else and avoid the crash. See the desert example script for adding a biome to all types.
 
-* The mod "Realistic World Generation" does not support BiomeTweaker's removal of biomes.
-
 * Animals and mobs won't spawn directly over water in ocean biomes even if added to the viable spawn lists. There must be at least 3 blocks between the grass and water.
 
 * Some biomes such as mesa have hard-coded generation blocks, and changing them will cause cave, ravine, etc.. generation to derp out.
