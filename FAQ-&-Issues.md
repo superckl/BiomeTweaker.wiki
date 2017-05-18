@@ -12,7 +12,7 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 * BiomeTweaker generates a report on every biome on startup. You can use this to copy biome properies and check for ID conflicts.
 
-* Minecraft keeps all registered biomes in a fixed size array (256). Even if you specify BiomeTweaker should remove a biome, it will still be present in that array. It is only removed from the [BiomeManager](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java). This causes it to not appear in world generation, but other mods can still retrieve references to it. Completely removing a biome causes bad things to happen.
+* Minecraft keeps all registered biomes in a fixed size array (256). Even if you specify BiomeTweaker should remove a biome, it will still be present in that array. It is only removed from the [BiomeManager](https://github.com/MinecraftForge/MinecraftForge/blob/1.11.x/src/main/java/net/minecraftforge/common/BiomeManager.java). This causes it to not appear in world generation, but other mods can still retrieve references to it. Completely removing a biome causes bad things to happen.
 
 * Tweaks are processed when FML indicates it has finished loading mods. This is done to ensure that all mods have registered their custom biomes, but it also means that other biome-related mods may not initially recognize biomes added through BiomeTweaker. If this is an issue for you, you can use the Tweaker object to change the application stage. See the script command reference for details.
 
@@ -20,7 +20,7 @@ Here are some basic facts about biomes that may be useful when using BiomeTweake
 
 * You can't remove oceanic, edge, desert, or mutated biomes. They are hard-coded into the generation code. Replace them instead.
 
-* Removing all biomes of a type may cause a crash. You can find biomes and their types [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L37). If you add a biome to all generation types, you can remove *everything* else and avoid the crash. See the desert example script for adding a biome to all types.
+* Removing all biomes of a type may cause a crash. You can find biomes and their types [here](https://github.com/MinecraftForge/MinecraftForge/blob/1.11.x/src/main/java/net/minecraftforge/common/BiomeManager.java#L38). If you add a biome to all generation types, you can remove *everything* else and avoid the crash. See the desert example script for adding a biome to all types.
 
 * Animals and mobs won't spawn directly over water in ocean biomes even if added to the viable spawn lists. There must be at least 3 blocks between the grass and water.
 
