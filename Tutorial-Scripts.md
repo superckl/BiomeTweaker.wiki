@@ -1,4 +1,4 @@
-The scripts below are from the YouTube tutorial series. You can find the playlist [here](https://youtu.be/hLPoo7irfg8).
+The scripts below are from the YouTube tutorial series. You can find the playlist [here](https://www.youtube.com/playlist?list=PLVYhvq7Ck82exlghmvYlezuSIgUanz7Xb).
 
 ## Part 1: Getting Started
 
