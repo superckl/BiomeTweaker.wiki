@@ -4,7 +4,7 @@ First, you're going to want to decide on a color. You can simply google 'color p
 
 ![](http://i.imgur.com/irzLrjx.png)
 
-You'll want to take the 'HEX' value and convert it to a decimal number. There's plenty of sites that will do that for you, like [this one](https://minecraft.curseforge.com/linkout?remoteUrl=http%253a%252f%252fwww.binaryhexconverter.com%252fhex-to-decimal-converter). Inputting 'f7df2a' into that site gives '16241402'. This value is what you will use in your script. For example:
+You'll want to take the 'HEX' value and convert it to a decimal number. There're plenty of sites that will do that for you, like [this one](https://minecraft.curseforge.com/linkout?remoteUrl=http%253a%252f%252fwww.binaryhexconverter.com%252fhex-to-decimal-converter). Inputting 'f7df2a' into that site gives '16241402'. This value is what you will use in your script. For example:
 
 ```
 plains = forBiomes(1)
