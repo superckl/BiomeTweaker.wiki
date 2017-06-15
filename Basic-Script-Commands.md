@@ -112,7 +112,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"name"** - This will set the name of biome, usually displayed in the f3 debug display. The second argument must be a String.
 
-* **"color"** - This sets the color field for the biome. I really don't know what this does. It takes an integer value that represents a standard RGB hex value.
+* **"color"** - This sets the color field for the biome. I really don't know what this does. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts).
 
 * **"height"** - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. However, this is fairly loose. The actual height experienced may vary. It takes a float argument, can be negative. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
 
@@ -140,13 +140,13 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"humidity"** - I'm not entirely certain what this does, haven't tested enough, although it seems to factor into a biome's foliage color along with temperature. Second argument is float.
 
-* **"waterTint"** - Again, not entirely sure. Probably takes a integer representation of a RGB hex value. Apparently applied to water color as a multiplier? Will test.
+* **"waterTint"** - Again, not entirely sure. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts), which is applied to water color as a multiplier.
 
-* **"grassColor"** - Sets the color of grass and tall grass. Takes an integer representation of an RGB hex value.
+* **"grassColor"** - Sets the color of grass and tall grass. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts).
 
-* **"foliageColor"** - Sets the color of trees and vines. Takes an integer representation of an RGB hex value.
+* **"foliageColor"** - Sets the color of trees and vines. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts).
 
-* **"waterColor"** - Added to the water color as a "tint". Takes an integer representation of an RGB hex value.
+* **"waterColor"** - Added to the water color as a "tint". [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts).
 
 * **"enableRain"** - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
