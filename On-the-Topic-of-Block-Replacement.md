@@ -27,7 +27,7 @@ That's because Minecraft looks for Stone when placing down top and filler blocks
 
     allBiomes.addActualFillerBlock("minecraft:sandstone")
 
-See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) for more info on the command.
+See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) for more info on the command. **It is disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
 # Setting the Replacement Stage and World
 
