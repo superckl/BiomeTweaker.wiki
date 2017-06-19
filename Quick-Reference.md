@@ -36,7 +36,7 @@ Below is a quick reference for possible script object and commands.
 
 * [set(String fields, Object value)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) - Used to set various properties of biomes. The type of "value" depends on the field being set.
 
-*[inheritProperties(String biomeToInheritFrom, String ... properties)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#inheritproperties) - Used to cause a biome to inherit properties from another biome.
+* [inheritProperties(String biomeToInheritFrom, String ... properties)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#inheritproperties) - Used to cause a biome to inherit properties from another biome.
 
 * [addSpawn(String entityClass, String type, int weight, int minCount, int maxCount)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addspawn) - Used to add an entity to a biome's possible spawn list.
 
