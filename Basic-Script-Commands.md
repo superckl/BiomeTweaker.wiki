@@ -311,6 +311,14 @@ Example:
 
     Tweaker.setPlacementStage("POST_ORES")
 
+## setWorld
+
+**This command only works with the `Tweaker` object.** This is a very powerful command that lets you control what world block replacement and decoration placement is done in. Any script lines appearing after this one and before the next `setWorld` will be done in the specified world. You can specify any integer here as the dimension number. In vanilla, 0 is the overwold, -1 is the nether, and 1 is the end. By default, there is no world selected, so tweaks are applied to all worlds. This resets to all worlds for every script file, or you can reset it yourself by passing no arguments to the command.
+
+Example:
+
+    Tweaker.setWorld(-1)
+
 # Biomes O' Plenty (BOP) Integration
 
 BiomeTweaker offers several modified commands to allow tweaking biomes while using the Biomes O' Plenty world type. There are also a few commands to allow some BOP biomes to generate properly in a non-BOP world.
