@@ -35,6 +35,8 @@ With v3.0, you have the option of specifying which replacement stage you want. S
 
 https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setplacementstage
 
+**Please note that any stage after "BIOME_BLOCKS" will cause a noticeable amount of lag if you're doing heavy block replacement. Try to keep the heavy duty stuff to "BIOME_BLOCKS" and only finesse in later stages in absolutely necessary.**
+
 # What's New in 2.0.152?
 
 With v2.0.152 and later, you have another feature you should know about, *weighting*. That's right, you can have weighted block replacement. BiomeTweaker now supports having multiple different blocks to replace one block with. How does it work? When BiomeTweaker goes to perform block replacements, it will pull a random entry for that block. All you need to do is specify weights as the first argument:
