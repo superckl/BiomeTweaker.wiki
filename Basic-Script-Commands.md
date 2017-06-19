@@ -293,13 +293,21 @@ Example:
 
     Tweaker.setAverageBiomeSize("largeBiomes", 20)
 
-## setStage
+## setStage or setScriptStage
 
-**This command only works with the `Tweaker` object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next `setStage` will be applied on the specified stage. This resets to "FINISHED_LOAD" for every file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/api/superscript/ScriptCommandManager.java#L17).
+**This command only works with the `Tweaker` object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next `setStage` will be applied on the specified stage. This resets to "FINISHED_LOAD" for every script file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/api/superscript/ScriptCommandManager.java#L17).
 
 Example:
 
-    Tweaker.setStage("PRE_INIT")
+    Tweaker.setScriptStage("PRE_INIT")
+
+## setPlacementStage
+
+**This command only works with the `Tweaker` object.** This is a very powerful command that lets you control when block replacement and decoration placement is done. Any script lines appearing after this one and before the next `setPlacementStage` will apply during the specified stage. Valid stages can be found [here](https://github.com/superckl/BiomeTweaker/blob/1.11/src/main/java/me/superckl/biometweaker/common/world/gen/PlacementStage.java), in the order they occur. See the [page on block replacement](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Block-Replacement) for more information of the block placement cycle. This resets to "BIOME_BLOCKS" for every script file.
+
+Example:
+
+    Tweaker.setPlacementStage("POST_ORES")
 
 # Biomes O' Plenty (BOP) Integration
 
