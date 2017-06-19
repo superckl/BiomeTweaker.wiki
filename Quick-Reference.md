@@ -52,7 +52,7 @@ Below is a quick reference for possible script object and commands.
 
 * [removeDecoration(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removedecoration) - Used to remove decoration from a biome.
 
-*[removeFeature(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removefeature) - Used to remove a feature from a biome.
+* [removeFeature(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removefeature) - Used to remove a feature from a biome.
 
 * [addDicType(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#adddictype) - Used to add a type to the BiomeDictionary.
 
