@@ -1,4 +1,13 @@
-BiomeTweaker 3.0 introduced the ability for you to create your own decoration for your biomes. This is done in a similar manner to tweaking biomes. To get started, you'll want to create a new decoration.
+BiomeTweaker 3.0 introduced the ability for you to create your own decoration for your biomes. This is done in a similar manner to tweaking biomes. To get started, you'll want to decide when you want your decoration to generate. This is done with the `setPlacementStage` command. A typical value would be "POST_ORES", and **you must set this yourself, it is not the default.** See the `setPlacementStage` command documentation for more information.
+
+https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setplacementstage
+
+Example:
+
+    Tweaker.setPlacementStage("POST_ORES")
+    #Ore script here
+
+Now you'll want to create a new decoration.
 
 # Creating a New Decoration
 
