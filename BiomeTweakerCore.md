@@ -2,6 +2,7 @@ BiomeTweakerCore is a optional complementary core mod for BiomeTweaker. It uses 
 
 * Setting `grassColor`
 * Setting `foliageColor`
+* Setting `skyColor`
 * Setting `waterColor` in biomes that don't call events
 * Setting `oceanTopBlock`
 * Setting `oceanTopBlockMeta`
