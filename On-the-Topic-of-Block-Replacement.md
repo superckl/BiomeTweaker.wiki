@@ -9,10 +9,7 @@ For this whole document, assume that
 ### Replacement Lifecycle
 
 
-    Chunk Creation -> Stone Maps placed (Stone and Water) -> BT Block Replacement -> Biome Top and Filler Block placement -> Biome Decoration placement
-
-
-That means you can't use block replacements to replace top and filler blocks. Use the `set` command instead, you silly person.
+    Chunk Creation -> Stone Maps placed (Stone and Water) -> Biome Block Replacement -> Biome Top and Filler Block Placement -> Chunk Population -> Decoration Placement
 
 # How Do I Replace Block X with Block Y?
 
@@ -31,6 +28,12 @@ That's because Minecraft looks for Stone when placing down top and filler blocks
     allBiomes.addActualFillerBlock("minecraft:sandstone")
 
 See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) for more info on the command.
+
+# Setting the Replacement Stage
+
+With v3.0, you have the option of specifying which replacement stage you want. See the `setPlacementStage` command for more information:
+
+https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setplacementstage
 
 # What's New in 2.0.152?
 
