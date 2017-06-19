@@ -10,9 +10,9 @@ There are several possible assignments, outlined below. Each assignment may or m
 
 ## forBiomes
 
-`forBiomes` does what you might expect it to do. This assignment requires at least one positive integer argument, but may take as many as you want. These arguments are the biome IDs for the biomes you want the object to represent. Take, for example, the following assignment
+`forBiomes` does what you might expect it to do. This assignment requires at least one positive integer argument, but may take as many as you want. These arguments are the resource locations or IDs for the biomes you want the object to represent. Take, for example, the following assignment
 
-    myBiomes = forBiomes(0, 20, 26, 156)
+    myBiomes = forBiomes("minecraft:ocean", 20, 26, 156)
 
 This assignment tells the object `myBiomes` that it is representing four biomes. In a Vanilla environment, these IDs correspond to Ocean, Extreme Hills Edge, Cold Beach, and Birch Hills Forest M, respectively. Now, whenever you refer to the object `myBiomes`, BiomeTweaker will know you are really referring to those biomes. We could also do something like the following:
 
@@ -34,9 +34,17 @@ This one represents biomes from entries in the BiomeDictionary. You can find the
 
 This allows you to specify a blacklist of ids to not tweak, but tweak everything else. For instance:
 
-    everythingButTaiga = forAllBiomesExcept(5)
+    everythingButTaiga = forAllBiomesExcept("minecraft:taiga")
 
 You can specify any amount of ids here.
+
+## forBiomesWithPropertyRange
+
+This allows you to specify biomes that fall within a certain range. It takes three arguments: the property, the minimum value, and the maximum value. The valid properties are given under the `set` command, and must be integer properties.
+
+Example:
+
+    coldBiomes = forBiomesWithPropertyRange("temperature", 0, 0.2)
 
 ## intersectionOf
 
@@ -62,10 +70,18 @@ Example:
 
 There also exists a 'static' object called `Tweaker`. This can always be used and does not need to be defined. Any commands that work on a biome object work with the Tweaker object, with the specification that you must specify the biome ID in each command. Example:
 
-    Tweaker.set(27, "liquidFillerBlock", "minecraft"lava")
+    Tweaker.set("minecraft:extreme_hills", "liquidFillerBlock", "minecraft"lava")
 
 
 Now that we've defined our object, let's actually do some stuff with it.
+
+## Custom Decorations
+
+BiomeTweaker allows you to create custom decorations for your biomes. See [the page on custom decorations](https://github.com/superckl/BiomeTweaker/wiki/Custom-Decorations) for more information.
+
+Example:
+
+    myDecoration = newOreDecoration()
 
 # Operating on Objects
 
@@ -75,13 +91,13 @@ In general, the period operator ('.') is used to operate on an object. Basically
 
 This is telling the `myBiomes` object (which should have been defined earlier) to set the temperature field to 0.
 
-## create
+## addBiome
 
-This command is used to create new biomes. **This must be called before any other command if you are using biome ids that do not already exist.** It takes two arguments. First, a string. This specifies the biome type. A list of already established types can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeManager.java#L167), however you can really put anything you want here and a new type will be created. Second, an integer specifying the generation weight. Usual values are around 10.
+This command is used to create new biomes. **This must be called before any other command if you are using biome ids that do not already exist.** It takes two arguments. First, a string. This specifies the biome resource location. You can put anything you want here, but it should be informative of what the biome is. For example, "plains". Second, you can optionally specify a biome to copy. This will attempt to copy all properties and the class from the existing biome to the new biome.
 
 Example
 
-    newBiomes.create("COOL", 15)
+    Tweaker.addBiome("crimson_plains", "minecraft:plains")
 
 ## remove
 
@@ -98,6 +114,14 @@ This command can be used to add a biome to generation. Some biomes (oceans, edge
 Example
 
     taigaBiomes.addToGeneration("WARM", 10)
+
+## addDecoration
+
+Use this command to add your custom decoration to a biome. See [the page on custom decorations](https://github.com/superckl/BiomeTweaker/wiki/Custom-Decorations) for more information.
+
+Example:
+
+    myBiome.addDecoration(myDecoration)
 
 ## addFlower & removeFlower
 
@@ -152,7 +176,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"enableSnow"** - Like `enableRain`, but determines if it snows instead of rains if the temperature if cold enough. Only meaningful if `enableRain` is true.
 
-* **"xxxPerChunk"** - This is used to set the generation density of features. The "xxx" means that there are multiple value that can be used. You can find the valid values [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/biometweaker/util/BiomeHelper.java#L230). The second argument must be a non-negative integer. Default for trees is usually around 10, others are usually 1-4. Most features generate in "patches", trees only generate one at a time. That is, setting flowers to 3 will generate 3 "patches" of flowers, while setting trees to 3 will generate 3 trees. **You must set the application stage to "INIT" or earlier for this to have any effect.**
+* **"xxxPerChunk"** - This is used to set the generation density of features. The "xxx" means that there are multiple value that can be used. You can find the valid values (without underscores) [here](https://github.com/MinecraftForge/MinecraftForge/blob/1.11.x/src/main/java/net/minecraftforge/event/terraingen/DecorateBiomeEvent.java#L112). The second argument must be a non-negative integer. Default for trees is usually around 10, others are usually 1-4. Most features generate in "patches", trees only generate one at a time. That is, setting flowers to 3 will generate 3 "patches" of flowers, while setting trees to 3 will generate 3 trees. **You must set the application stage to "INIT" or earlier for this to have any effect.**
 
 * **"genWeight"** - Used to change the generation weight of biomes. The second argument must be a non-negative integer. Standard value for vanilla biomes is 10. Some thing like 1000 will cause the world to be almost entirely that biome.
 
@@ -171,6 +195,14 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 Example:
 
     myBiomes.set("topBlock", "minecraft:netherrack")
+
+## inheritProperties
+
+This command allows you to copy properties from one biome to another. You can specify any amount of properties to inherit, and giving none will cause all properties to be inherited. A list of properties is given under the `set` command.
+
+Example:
+
+    crimsonPlains.inheritProperties("minecraft:hell", "temperature", "humidity")
 
 ## addSpawn
 
