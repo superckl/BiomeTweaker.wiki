@@ -190,7 +190,7 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"genTallPlants"** - If set to false, plants such as sunflowers and double tall grass won't generate. **This is a global tweak, affecting all biomes.**
 
-* **"skyColor"** - Sets the color of the sky (not the horizon). Takes an integer representation of an RGB hex value.
+* **"skyColor"** - Sets the color of the sky (not the horizon). Takes an integer representation of an RGB hex value. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
 Example:
 
