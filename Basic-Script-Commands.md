@@ -150,13 +150,13 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"fillerBlockMeta"** - Used to set the metadata for the `fillerBlock`. Takes an integer between 0 and 15.
 
-* **"oceanTopBlock"** - Used to set the block that appears on the ocean floor. By default, this is usually gravel, or "minecraft:gravel". The argument is a String argument representing the block.
+* **"oceanTopBlock"** - Used to set the block that appears on the ocean floor. By default, this is usually gravel, or "minecraft:gravel". The argument is a String argument representing the block. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
-* **"oceanTopBlockMeta"** - Used to set the metadata for the `oceanTopBlock`. Takes an integer between 0 and 15.
+* **"oceanTopBlockMeta"** - Used to set the metadata for the `oceanTopBlock`. Takes an integer between 0 and 15. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
-* **"oceanFillerBlock"** - Like `oceanTopBlock`, but used to set the filler block, directly under the top block. Usually "minecraft:stone". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use `registerGenBlockRep` for the rest of the way to bedrock.
+* **"oceanFillerBlock"** - Like `oceanTopBlock`, but used to set the filler block, directly under the top block. Usually "minecraft:stone". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use `registerGenBlockRep` for the rest of the way to bedrock. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
-* **"oceanFillerBlockMeta"** - Used to set the metadata for the `oceanFillerBlock`. Takes an integer between 0 and 15.
+* **"oceanFillerBlockMeta"** - Used to set the metadata for the `oceanFillerBlock`. Takes an integer between 0 and 15. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
 * **"liquidFillerBlock"** - **Changed in v1.0.** Similar to `actualFillerBlock` before v1.0, but used for liquids (mainly in the oceans). Default is "minecraft:water".
 
@@ -166,11 +166,11 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"waterTint"** - Again, not entirely sure. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts), which is applied to water color as a multiplier.
 
-* **"grassColor"** - Sets the color of grass and tall grass. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts).
+* **"grassColor"** - Sets the color of grass and tall grass. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts). **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
-* **"foliageColor"** - Sets the color of trees and vines. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts).
+* **"foliageColor"** - Sets the color of trees and vines. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts). **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
-* **"waterColor"** - Added to the water color as a "tint". [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts).
+* **"waterColor"** - Added to the water color as a "tint". [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts). **May not work in some biomes. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore) to work in all biomes.**
 
 * **"enableRain"** - Determines if it rains in a biome. Second argument is a boolean (true or false, no quotes).
 
@@ -279,7 +279,7 @@ Example
 
 ## addActualFillerBlock
 
-This command replaces the previous `actualFillerBlock` option in the `set` command. This is set to indicate what blocks should be considered as the filler, rather than just vanilla stone. Since you can now have several weighted options to replace one block, there may be more than one actual filler block. This command simply takes a String representation of a block, and optionally a metadata value. If no metadata is specified, the default state of the block will be used.
+This command replaces the previous `actualFillerBlock` option in the `set` command. This is set to indicate what blocks should be considered as the filler, rather than just vanilla stone. Since you can now have several weighted options to replace one block, there may be more than one actual filler block. This command simply takes a String representation of a block, and optionally a metadata value. If no metadata is specified, the default state of the block will be used. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
 Example
 
