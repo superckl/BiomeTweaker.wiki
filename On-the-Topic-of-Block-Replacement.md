@@ -29,11 +29,12 @@ That's because Minecraft looks for Stone when placing down top and filler blocks
 
 See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) for more info on the command.
 
-# Setting the Replacement Stage
+# Setting the Replacement Stage and World
 
-With v3.0, you have the option of specifying which replacement stage you want. See the `setPlacementStage` command for more information:
+With v3.0, you have the option of specifying which replacement stage  and world you want. See the `setPlacementStage` and `setWorld` commands for more information:
 
 https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setplacementstage
+https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setworld
 
 **Please note that any stage after "BIOME_BLOCKS" will cause a noticeable amount of lag if you're doing heavy block replacement. Try to keep the heavy duty stuff to "BIOME_BLOCKS" and only finesse in later stages in absolutely necessary.**
 
