@@ -48,6 +48,8 @@ Below is a quick reference for possible script object and commands.
 
 * [setPlacementStage(String stage)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setscriptstage) - **Only works with the 'Tweaker' object.** Used to set the placement stage.
 
+*[setWorld(int dimensionID)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setworld) - **Only works with the 'Tweaker' object.** Used to set the placement world.
+
 * [setAverageBiomeSize(int size)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setaveragebiomesize) - Used to set the average size of biomes.
 
 * [removeDecoration(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removedecoration) - Used to remove decoration from a biome.
