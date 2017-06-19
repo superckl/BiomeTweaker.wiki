@@ -14,9 +14,17 @@ Below is a quick reference for possible script object and commands.
 
 * [subtractFrom(int ... biomeIDs)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#subtractfrom) - Creates an object representing the first object passed with all subsequent objects subtracted from it.
 
+* [forBiomesWithPropertyRange(String property, int min, int max)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#forbiomeswithpropertyrange) - Creates an object representing all biomes the specified property that falls in the given range.
+
+* [newOreDecoration()](https://github.com/superckl/BiomeTweaker/wiki/Custom-Decorations#neworedecoration) - Creates a new ore decoration for customization.
+
+* [newTreeDecoration()](https://github.com/superckl/BiomeTweaker/wiki/Custom-Decorations#newtreedecoration) - Creates a new tree decoration for customization.
+
+* [newClusterDecoration()](https://github.com/superckl/BiomeTweaker/wiki/Custom-Decorations#newclusterdecoration) - Creates a new cluster decoration for customization.
+
 # Commands
 
-* [create(String, type, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#create) - Used to create biomes.
+* [addBiome(String name, String biomeToCopy (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addbiome) - Used to create biomes.
 
 * [remove()](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#remove) - Used to remove the biomes from world generation.
 
@@ -28,17 +36,23 @@ Below is a quick reference for possible script object and commands.
 
 * [set(String fields, Object value)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) - Used to set various properties of biomes. The type of "value" depends on the field being set.
 
+*[inheritProperties(String biomeToInheritFrom, String ... properties)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#inheritproperties) - Used to cause a biome to inherit properties from another biome.
+
 * [addSpawn(String entityClass, String type, int weight, int minCount, int maxCount)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addspawn) - Used to add an entity to a biome's possible spawn list.
 
 * [removeSpawn(String entityClass, String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removespawn) - Used to remove an entity from a biome's possible spawn list.
 
 * [removeAllSpawns(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removeallspawns) - Used to remove all possible spawns from a biome's possible spawn list.
 
-* [setStage(String stage)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setstage) - **Only works with the 'Tweaker' object.** Used to set tweak application stage.
+* [setScriptStage(String stage)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setstage-or-setscriptstage) - **Only works with the 'Tweaker' object.** Used to set tweak application stage.
+
+* [setPlacementStage(String stage)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setscriptstage) - **Only works with the 'Tweaker' object.** Used to set the placement stage.
 
 * [setAverageBiomeSize(int size)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setaveragebiomesize) - Used to set the average size of biomes.
 
 * [removeDecoration(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removedecoration) - Used to remove decoration from a biome.
+
+*[removeFeature(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removefeature) - Used to remove a feature from a biome.
 
 * [addDicType(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#adddictype) - Used to add a type to the BiomeDictionary.
 
