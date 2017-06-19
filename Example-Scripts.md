@@ -1,9 +1,3 @@
-## Crimson Biome (Sort of)
-
-**Changes in recent versions are not reflected in this script.** Covered in the following Youtube video:
-
-https://youtu.be/4EMEa07yKqw
-
 ## Creating a Desert World
 
 The following script created by clubpetey can be used to create a world that is mostly desert. The oceans and rivers will also be dry, but lakes will still be present as the only water source.
