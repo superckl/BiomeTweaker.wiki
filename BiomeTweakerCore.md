@@ -10,5 +10,5 @@ BiomeTweakerCore is a optional complementary core mod for BiomeTweaker. It uses 
 * Adding filler blocks via `addActualFillerBlock`
 * Overriding top and filler blocks in stubborn biomes
 
-See it's GitHub page here:
+See the GitHub page here:
 https://github.com/superckl/BiomeTweakerCore
