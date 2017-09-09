@@ -83,6 +83,17 @@ Example:
 
     myDecoration = newOreDecoration()
 
+## Blocks
+
+When you need to use blocks in scripts, you have two options. If you don't need to specify any properties, you can simply give the resource name of the block, such as "minecraft:grass". If you need to specify properties, you must use a custom block object. See [the page on custom blocks](https://github.com/superckl/BiomeTweaker/wiki/Custom-Blocks) for more information.
+
+Example:
+
+    myBlock = forBlock("minecraft:stone")
+    myBlock.setProperty("variant", "andesite")
+    allBiomes.addActualFillerBlock(myBlock)
+    allBiomes.addActualFillerBlock("minecraft:grass")
+
 # Operating on Objects
 
 In general, the period operator ('.') is used to operate on an object. Basically, this tells the object to do something. Here's an example:
@@ -243,6 +254,14 @@ This is used to remove features from a biome, such as dungeons, lakes, and anima
 Example:
 
     nether.removeFeature("NETHER_LAVA")
+
+## removeOre
+
+This is used to remove ores from generation. It takes a string argument for the type. Valid values are: "COAL", "DIAMOND", "DIRT", "GOLD", "GRAVEL", "IRON", "LAPIS", "REDSTONE", "QUARTZ", "DIORITE", "GRANITE", "ANDESITE", "EMERALD", "SILVERFISH", "CUSTOM".
+
+Example:
+
+    allBiomes.removeOre("IRON")
 
 ## addDicType
 
