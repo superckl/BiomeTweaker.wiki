@@ -36,7 +36,7 @@ With v3.0, you have the option of specifying which replacement stage  and world 
 https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setplacementstage
 https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setworld
 
-**Please note that any stage after "BIOME_BLOCKS" will cause a noticeable amount of lag if you're doing heavy block replacement. Try to keep the heavy duty stuff to "BIOME_BLOCKS" and only finesse in later stages in absolutely necessary.**
+**Please note that any stage after "BIOME_BLOCKS" may cause a noticeable amount of lag if you're doing heavy block replacement. Try to keep the heavy duty stuff to "BIOME_BLOCKS" and only finesse in later stages in absolutely necessary. You should not do any replacement during The "PRE_ORES" or "POST_ORES" stages.**
 
 # What's New in 2.0.152?
 
