@@ -30,9 +30,9 @@ Below is a quick reference for possible script object and commands.
 
 * [addToGeneration(String type, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addtogeneration) - Used to add biomes to world generation.
 
-* [addFlower(String block, int metadata, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addflower--removeflower) - Used to add a flower to Forge's registry for a biome.
+* [addFlower(Block block, int weight)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addflower--removeflower) - Used to add a flower to Forge's registry for a biome.
 
-* [removeFlower(String block, int metadata)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addflower--removeflower) - Used to remove a flower from Forge's registry for a biome.
+* [removeFlower(Block block)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addflower--removeflower) - Used to remove a flower from Forge's registry for a biome.
 
 * [set(String fields, Object value)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#set) - Used to set various properties of biomes. The type of "value" depends on the field being set.
 
@@ -56,12 +56,14 @@ Below is a quick reference for possible script object and commands.
 
 * [removeFeature(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removefeature) - Used to remove a feature from a biome.
 
+* [removeOre(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removeore) - Used to remove an ore from a biome.
+
 * [addDicType(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#adddictype) - Used to add a type to the BiomeDictionary.
 
 * [removeDicType(String type)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#removedictype) - Used to remove a type from the BiomeDictionary.
 
-* [registerGenBlockRep(int weight (optional), String blockToReplace, int metadata (optional), String blockToPut, int metadata (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenblockrep) - Used to replace blocks at generation.
+* [registerGenBlockRep(int weight (optional), Block blockToReplace, Block blockToPut)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenblockrep) - Used to replace blocks at generation.
 
 * [registerGenBiomeRep(int biome)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenbiomerep) - Used to replace biomes at generation.
 
-* [addActualFillerBlock(String block, int metadata (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addactualfillerblock) - Used to add blocks to be considered instead of stone when placing top and filler blocks.
+* [addActualFillerBlock(Block block)](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addactualfillerblock) - Used to add blocks to be considered instead of stone when placing top and filler blocks.
