@@ -136,9 +136,9 @@ Example:
 
 ## addFlower & removeFlower
 
-Currently, these are essentially useless. These commands allow you to add blocks to Forge's flower collection for a biome, which isn't ever used by anything. The `addFlower` command takes three arguments, a String for the block, a non-negative integer for the block's metadata, and a non-negative integer for the flower's weight. The `removeFlower` commands does not take the weight argument. Example:
+Currently, these are essentially useless. These commands allow you to add blocks to Forge's flower collection for a biome, which isn't ever used by anything. The `addFlower` command takes two arguments, a block and a non-negative integer for the flower's weight. The `removeFlower` commands does not take the weight argument. Example:
 
-    myBiomes.addFlower("minecraft:yellow_flower", 0, 10)
+    myBiomes.addFlower("minecraft:yellow_flower", 10)
     myBiomes.removeFlower("minecraft:yellow_flower", 0)
 
 ## set
@@ -153,21 +153,13 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"heightVariation"** - This determines how far the land generation will stray from the root height on average. Seems to be multiplied by 32 when generating, but more extreme values have been experienced. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
 
-* **"topBlock"** - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a String argument representing the block.
-
-* **"topBlockMeta"** - Used to set the metadata for the `topBlock`. Takes an integer between 0 and 15.
+* **"topBlock"** - Used to set the block that appears on top of a biome. By default, this is usually dirt, or "minecraft:grass". The argument is a block.
 
 * **"fillerBlock"** - Like `topBlock`, but used to set the filler block for a biome. Usually "minecraft:dirt". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use `registerGenBlockRep` for the rest of the way to bedrock.
 
-* **"fillerBlockMeta"** - Used to set the metadata for the `fillerBlock`. Takes an integer between 0 and 15.
-
-* **"oceanTopBlock"** - Used to set the block that appears on the ocean floor. By default, this is usually gravel, or "minecraft:gravel". The argument is a String argument representing the block. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
-
-* **"oceanTopBlockMeta"** - Used to set the metadata for the `oceanTopBlock`. Takes an integer between 0 and 15. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
+* **"oceanTopBlock"** - Used to set the block that appears on the ocean floor. By default, this is usually gravel, or "minecraft:gravel". The argument a block. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
 * **"oceanFillerBlock"** - Like `oceanTopBlock`, but used to set the filler block, directly under the top block. Usually "minecraft:stone". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use `registerGenBlockRep` for the rest of the way to bedrock. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
-
-* **"oceanFillerBlockMeta"** - Used to set the metadata for the `oceanFillerBlock`. Takes an integer between 0 and 15. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
 * **"liquidFillerBlock"** - **Changed in v1.0.** Similar to `actualFillerBlock` before v1.0, but used for liquids (mainly in the oceans). Default is "minecraft:water".
 
@@ -281,7 +273,7 @@ Example:
 
 ## registerGenBlockRep
 
-A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and three optional arguments. First, optionally, a weight. If there are multiple replacements registered for the same block, you can specify a selection weight here. If none is specified, it will default to 1. Second, a string for the block that should be replaced. Third, optionally an integer for the metadata to replace. If this is not provided, all metadata will be replaced. Fourth, a string for the block to replace with. Fifth, another integer for the metadata to replace with. If this is not provided, the metadata will be assumed to be 0.
+A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and one optional arguments. First, optionally, a weight. If there are multiple replacements registered for the same block, you can specify a selection weight here. If none is specified, it will default to 1. Second, the block that should be replaced. Third, the block to replace with.
 
 Example
 
@@ -298,7 +290,7 @@ Example
 
 ## addActualFillerBlock
 
-This command replaces the previous `actualFillerBlock` option in the `set` command. This is set to indicate what blocks should be considered as the filler, rather than just vanilla stone. Since you can now have several weighted options to replace one block, there may be more than one actual filler block. This command simply takes a String representation of a block, and optionally a metadata value. If no metadata is specified, the default state of the block will be used. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
+This command replaces the previous `actualFillerBlock` option in the `set` command. This is set to indicate what blocks should be considered as the filler, rather than just vanilla stone. Since you can now have several weighted options to replace one block, there may be more than one actual filler block. This command simply a block. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
 Example
 
