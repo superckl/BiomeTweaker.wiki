@@ -102,9 +102,9 @@ In general, the period operator ('.') is used to operate on an object. Basically
 
 This is telling the `myBiomes` object (which should have been defined earlier) to set the temperature field to 0.
 
-## addBiome
+## createBiome
 
-This command is used to create new biomes. **This must be called before any other command if you are using biome ids that do not already exist.** It takes two arguments. First, a string. This specifies the biome resource location. You can put anything you want here, but it should be informative of what the biome is. For example, "plains". Second, you can optionally specify a biome to copy. This will attempt to copy all properties and the class from the existing biome to the new biome.
+This command is used to create new biomes. **This must be called before any other command if you are using biome ids that do not already exist.** It takes 1-2 arguments. First, a string. This specifies the biome resource location. You can put anything you want here, but it should be informative of what the biome is. For example, "plains". Second, you can optionally specify a biome to copy. This will attempt to copy all properties and the class from the existing biome to the new biome. The biome will then be created with the resource location "biometweaker:<rloc>", where "<rloc>" is the first argument you passed to the command.
 
 Example
 
