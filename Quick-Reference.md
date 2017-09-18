@@ -24,7 +24,7 @@ Below is a quick reference for possible script object and commands.
 
 # Commands
 
-* [addBiome(String name, String biomeToCopy (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#addbiome) - Used to create biomes.
+* [createBiome(String name, String biomeToCopy (optional))](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#createbiome) - Used to create biomes.
 
 * [remove()](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#remove) - Used to remove the biomes from world generation.
 
