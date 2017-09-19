@@ -108,7 +108,7 @@ This command is used to create new biomes. **This must be called before any othe
 
 Example
 
-    Tweaker.addBiome("crimson_plains", "minecraft:plains")
+    Tweaker.createBiome("crimson_plains", "minecraft:plains")
 
 ## remove
 
