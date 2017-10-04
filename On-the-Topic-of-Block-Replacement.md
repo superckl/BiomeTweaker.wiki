@@ -13,10 +13,10 @@ For this whole document, assume that
 
 # How Do I Replace Block X with Block Y?
 
-Let's assume you want to replace the Stone that generates naturally with Chiseled Sandstone. Blocks have something called a Block ID. They are strings that are in the format "owner:blockname". So, Stone is "minecraft:stone" and Sandstone is "minecraft:sandstone". This also applies for mods, but you'll have to look it up yourself. So, replacing Stone with Chiseled Sandstone can be done with
+Let's assume you want to replace the Stone that generates naturally with Sandstone. Blocks have something called a Block ID. They are strings that are in the format "owner:blockname". So, Stone is "minecraft:stone" and Sandstone is "minecraft:sandstone". This also applies for mods, but you'll have to look it up yourself. So, replacing Stone with Sandstone can be done with
 
 
-    allBiomes.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
+    allBiomes.registerGenBlockRep("minecraft:stone", "minecraft:sandstone")
 
 
 See the [the official documentation](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#registergenblockrep) for more info on the command.
