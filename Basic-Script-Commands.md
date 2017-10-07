@@ -104,7 +104,7 @@ This is telling the `myBiomes` object (which should have been defined earlier) t
 
 ## createBiome
 
-This command is used to create new biomes. **This must be called before any other command if you are using biome ids that do not already exist.** It takes 1-2 arguments. First, a string. This specifies the biome resource location. You can put anything you want here, but it should be informative of what the biome is. For example, "plains". Second, you can optionally specify a biome to copy. This will attempt to copy all properties and the class from the existing biome to the new biome. The biome will then be created with the resource location "biometweaker:<rloc>", where "<rloc>" is the first argument you passed to the command.
+This command is used to create new biomes. **This must be called before any other command if you are using biome ids that do not already exist. You must use the "BIOME_REGISTRY" script stage for anything involving new biomes in 1.12.** It takes 1-2 arguments. First, a string. This specifies the biome resource location. You can put anything you want here, but it should be informative of what the biome is. For example, "plains". Second, you can optionally specify a biome to copy. This will attempt to copy all properties and the class from the existing biome to the new biome. The biome will then be created with the resource location "biometweaker:<rloc>", where "<rloc>" is the first argument you passed to the command.
 
 Example
 
@@ -146,8 +146,6 @@ Currently, these are essentially useless. These commands allow you to add blocks
 This is by far the most useful command, allowing you to tweak nearly every setting of a biome. This command takes two arguments. The first argument is a String to determine what value is set, and the second is what to set that value to. The type for the second argument depends on the first argument. Possible first argument are given below.
 
 * **"name"** - This will set the name of biome, usually displayed in the f3 debug display. The second argument must be a String.
-
-* **"color"** - This sets the color field for the biome. I really don't know what this does. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts).
 
 * **"height"** - This determines the base height for the biomes land generation. This is multiplied by 32 and added to 64. However, this is fairly loose. The actual height experienced may vary. It takes a float argument, can be negative. The second argument is a float. See [this issue](https://github.com/superckl/BiomeTweaker/issues/3) for more info.
 
@@ -306,7 +304,7 @@ Example:
 
 ## setStage or setScriptStage
 
-**This command only works with the `Tweaker` object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next `setStage` will be applied on the specified stage. This resets to "FINISHED_LOAD" for every script file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/master/src/main/java/me/superckl/api/superscript/ScriptCommandManager.java#L17).
+**This command only works with the `Tweaker` object.** Used to tell BiomeTweaker what stage of the FML lifecycle to apply tweaks. Any script lines appearing after this one and before the next `setStage` will be applied on the specified stage. This resets to "FINISHED_LOAD" for every script file. Takes a String argument. Valid stages are given [here](https://github.com/superckl/BiomeTweaker/blob/1.12/src/main/java/me/superckl/api/superscript/ApplicationStage.java#L6).
 
 Example:
 
