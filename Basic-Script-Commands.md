@@ -207,7 +207,7 @@ Example:
 
 ## addSpawn
 
-This commands is used to add Entity spawns to  a biome. It takes five arguments. First, a String representing the name of the Entity. An example of this "net.minecraft.entity.monster.EntityPigZombie". The second argument is the type of spawn this should be registered as. there are four possible values for this: "CREATURE", "MONSTER", "CAVE_CREATURE", "WATER_CREATURE". They are pretty self-explanatory. The last three arguments are non-negative integers. First, the weight of the spawn. This determines how often the entity will spawn. Second, the minimum group count. This determines the minimum size of spawn groups. Third, the maximum group count.
+This commands is used to add Entity spawns to  a biome. It takes five arguments. First, a String representing the name of the Entity. An example of this "net.minecraft.entity.monster.EntityPigZombie". The second argument is the type of spawn this should be registered as. there are four possible values for this: "CREATURE", "MONSTER", "AMBIENT", "WATER_CREATURE". They are pretty self-explanatory. The last three arguments are non-negative integers. First, the weight of the spawn. This determines how often the entity will spawn. Second, the minimum group count. This determines the minimum size of spawn groups. Third, the maximum group count.
 
 Example:
 
