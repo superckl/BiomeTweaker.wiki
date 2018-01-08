@@ -275,7 +275,10 @@ A very powerful command that allows you to register replacements for any block p
 
 Example
 
-    taigaBiome.registerGenBlockRep("minecraft:stone", "minecraft:sandstone", 1)
+    andesite = forBlock("minecraft:stone")
+    andesite.setProperty("variant", "andesite")
+    taigaBiome.registerGenBlockRep("minecraft:stone", andesite)
+    taigaBiome.registerGenBlockRep(4, "minecraft:stone", "minecraft:sandstone")
 
 ## registerGenBiomeRep
 
@@ -292,7 +295,7 @@ This command replaces the previous `actualFillerBlock` option in the `set` comma
 
 Example
 
-    taigaBiome.addActualFillerBlock("minecraft:sandstone", 1)
+    taigaBiome.addActualFillerBlock("minecraft:sandstone")
 
 ## setAverageBiomeSize
 
