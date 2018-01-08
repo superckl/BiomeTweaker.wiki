@@ -253,21 +253,21 @@ Example:
 
     allBiomes.removeOre("IRON")
 
-## addDicType
+## addDicTypes
 
 Used to add a type to the BiomeDictionary for a biome. This is mainly used by other mods to keep tabs on biomes. You can specify what you want, but the default values can be found [here](https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L15).
 
 Example:
 
-    taigaBiome.addDicType("BEACH")
+    taigaBiome.addDicTypes("BEACH")
 
-## removeDicType
+## removeDicTypes
 
 Nearly identical to `addDicType`, but used to remove a type from the BiomeDictionary for a biome.
 
 Example:
 
-    taigaBiome.removeDicType("CONIFEROUS")
+    taigaBiome.removeDicTypes("CONIFEROUS")
 
 ## registerGenBlockRep
 
