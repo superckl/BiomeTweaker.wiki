@@ -38,6 +38,14 @@ Example:
 
     oreDec = newClusterDecoration()
 
+## newSplotchDecoration
+
+This decoration mimics your usual clay placement. It generate flat splotches of the desired block.
+
+Example:
+
+    splotchDec = newSplotchDecoration();
+
 # Customizing Your New Decoration
 
 You can customize your decoration in the same way tweak biomes. All decorations share a few customization options, but each decoration has their own unique set of options.
@@ -82,13 +90,13 @@ Example:
 
     oreDec.setHeights(0, 32)
 
-### setBlockToReplace
+### addBlockToReplace
 
-This command lets you set the block that the ore should replace. You must specify the block's resource location, and optionally a metadata value. If no metadata is specified, the block's default state will be used. Defaults to stone.
+This command lets you add a block that the ore should replace. Defaults to stone.
 
 Example:
 
-    oreDec.setBlockToReplace("minecraft:dirt")
+    oreDec.addBlockToReplace("minecraft:dirt")
 
 ## Tree Decorations
 
@@ -112,7 +120,7 @@ Example:
 
 ### setLeafBlock
 
-This command lets you set the block that will generate as leaves. You must specify the block's resource location, and optionally a metadata value. If no metadata is specified, the block's default state will be used. Defaults to regular oak leaves.
+This command lets you set the block that will generate as leaves. Defaults to regular oak leaves.
 
 Example:
 
@@ -128,7 +136,7 @@ Example:
 
 ### addSoilBlock
 
-This command lets you set the blocks that this tree can generate on. You must specify the block's resource location, and optionally a metadata value. If no metadata is specified, the block's default state will be used. Defaults to nothing, which requires `checkCanGrow` to grow.
+This command lets you set the blocks that this tree can generate on. Defaults to nothing, which requires `checkCanGrow` to grow.
 
 Example:
 
@@ -180,8 +188,44 @@ Example:
 
 ### addSoilBlock
 
-This command lets you set the blocks that this cluster can generate on. You must specify the block's resource location, and optionally a metadata value. If no metadata is specified, the block's default state will be used. Defaults to nothing, which allows the cluster to generate on anything except air.
+This command lets you set the blocks that this cluster can generate on. Defaults to nothing, which allows the cluster to generate on anything except air.
 
 Example:
 
     clusterDec.addSoilBlock("minecraft:grass")
+
+## Splotch Decorations
+
+Ore decorations admit three more options. These allow you to customize the options you typically think of when you imagine ores.
+
+### setSize
+
+This command lets you set the rough radius of blocks that will generate per splotch. This is not a rigid value, more like a recommendation. Defaults to 4.
+
+Example:
+
+    splotchDec.setSize(5)
+
+### setRequiresBaseBlock
+
+This command lets you set if the splotch needs a base block. This is the block that must be present for the splotch to generate. For example, clay has water as a base block (you only find clay near water). If set to false, the splotch decoration can generate anywhere it finds blocks it can replace. Defaults to true.
+
+Example:
+
+    splotchDec.setRequiresBaseBlock(false)
+
+### addBaseBlock
+
+This command lets you add a base block for the splotch decoration. See the previous command for an explanation of base blocks. This does nothing if you set requires base block to false. Defaults to nothing.
+
+Example:
+
+    splotchDec.addBaseBlock("minecraft:grass")
+
+### addBlockToReplace
+
+This command lets you add a block that the splotch should replace. Defaults to nothing.
+
+Example:
+
+    splotchDec.addBlockToReplace("minecraft:dirt")
