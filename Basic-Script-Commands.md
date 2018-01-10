@@ -165,8 +165,6 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"humidity"** - I'm not entirely certain what this does, haven't tested enough, although it seems to factor into a biome's foliage color along with temperature. Second argument is float.
 
-* **"waterTint"** - Again, not entirely sure. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts), which is applied to water color as a multiplier.
-
 * **"grassColor"** - Sets the color of grass and tall grass. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts). **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
 * **"foliageColor"** - Sets the color of trees and vines. [It takes an integer value that represents a standard RGB hex value](https://github.com/superckl/BiomeTweaker/wiki/Color-Codes-for-Scripts). **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
