@@ -189,7 +189,12 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"genTallPlants"** - If set to false, plants such as sunflowers and double tall grass won't generate. **This is a global tweak, affecting all biomes.**
 
-* **"skyColor"** - Sets the color of the sky (not the horizon). Takes an integer representation of an RGB hex value. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
+* **"skyColor"** - Sets the color of the sky (not the horizon, see `fogColor` for that). Takes an integer representation of an RGB hex value. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
+
+* **"genScatteredFeatures"** - Sets if scattered features should generate. Scattered features are biome-specific structures such as swamp huts, jungle temples, and desert temples. Set to false to disable generation.
+
+* **"fogColor"** - Sets the fog (or horizon) color. Takes an integer representation of an RGB hex value. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
+* **"genInitialSnow"** - Sets if the initial snow generator should run. Even if snow is disabled, snow will initially be placed in very cold biomes. Set to false to disable that.
 
 Example:
 
@@ -269,7 +274,7 @@ Example:
 
 ## registerGenBlockRep
 
-A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and one optional arguments. First, optionally, a weight. If there are multiple replacements registered for the same block, you can specify a selection weight here. If none is specified, it will default to 1. Second, the block that should be replaced. Third, the block to replace with.
+A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and one optional arguments. First, optionally, a weight. If there are multiple replacements registered for the same block, you can specify a selection weight here. If none is specified, it will default to 1. Second, the block that should be replaced. Third, the block to replace with. See [the page on block replacement](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Block-Replacement) for more advanced uses of this command.
 
 Example
 
