@@ -38,9 +38,9 @@ https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#setworld
 
 **Please note that any stage after "BIOME_BLOCKS" may cause a noticeable amount of lag if you're doing heavy block replacement. Try to keep the heavy duty stuff to "BIOME_BLOCKS" and only finesse in later stages in absolutely necessary. You should not do any replacement during The "PRE_ORES" or "POST_ORES" stages.**
 
-# What's New in 2.0.152?
+# Weighting
 
-With v2.0.152 and later, you have another feature you should know about, *weighting*. That's right, you can have weighted block replacement. BiomeTweaker now supports having multiple different blocks to replace one block with. How does it work? When BiomeTweaker goes to perform block replacements, it will pull a random entry for that block. All you need to do is specify weights as the first argument:
+That's right, you can have weighted block replacement. BiomeTweaker supports having multiple different blocks to replace one block with. How does it work? When BiomeTweaker goes to perform block replacements, it will pull a random entry for that block. All you need to do is specify weights as the first argument:
 
 ```
 allBiomes.registerGenBlockRep(3, "minecraft:stone", "minecraft:sandstone", 1)
@@ -53,3 +53,31 @@ If you don't specify a weight, it will default to 1. Now that new `addActualFill
     allBiomes.set("contiguousReplacement", true)
 
 Now BiomeTweaker will carry over the picked entry for all connected chunks of the same biome. Independent swathes of the biome can have separate blocks, but each swathe will have a contiguous replacement.
+
+# Advanced Block Replacements
+
+BiomeTweaker also allows you to specify many other parameters for block replacement through the block replacement objects. You can instantiate one like this:
+
+```
+blockRep = newBlockReplacement()
+```
+
+You can then set various properties such as the block and the min and max y. This object can then be passed to the `registerGenBlocRep` command instead of the second block. An example of replacing stone with andesite above y=60 is given below.
+
+Example:
+```
+blockRep = newBlockReplacement()
+andesite = forBlock("minecraft:stone")
+andesite.setProperty("variant", "andesite")
+blockRep.set("block", andesite)
+blockRep.set("minY", 60)
+allBiomes = forAllBiomes()
+allBiomes.registerGenBlockRep("minecraft:stone", blockRep)
+```
+
+The block replacement objects have various properties you can set, they are given below:
+
+* **minX, minY, minZ** - Sets the minimum coordinate this replacement should happen at. This is in *world* coordinates.
+* **maxX, maxY, maxZ** - Sets the maximum coordinate this replacement should happen at. This is in *world* coordinates.
+* **minChunkX, minChunkZ** - Sets the minimum chunk coordinate this replacement should happen at. This is in *chunk* coordinates (0-15).
+* **maxChunkX, maxChunkZ** - Sets the maximum chunk coordinate this replacement should happen at. This is in *chunk* coordinates (0-15).
