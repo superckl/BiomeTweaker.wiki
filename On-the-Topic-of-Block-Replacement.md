@@ -77,6 +77,7 @@ allBiomes.registerGenBlockRep("minecraft:stone", blockRep)
 
 The block replacement objects have various properties you can set, they are given below:
 
+* **block** - Sets the block this replacement should place.
 * **minX, minY, minZ** - Sets the minimum coordinate this replacement should happen at. This is in *world* coordinates.
 * **maxX, maxY, maxZ** - Sets the maximum coordinate this replacement should happen at. This is in *world* coordinates.
 * **minChunkX, minChunkZ** - Sets the minimum chunk coordinate this replacement should happen at. This is in *chunk* coordinates (0-15).
