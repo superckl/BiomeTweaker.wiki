@@ -60,7 +60,7 @@ All decoration admit the `count` and `block` options.
 
 * **count** - Sets how many of this decoration to generate in a chunk. It defaults to 10, but typical values differ for each decoration.
 
-* **block** - Sets a decoration's main block. For ores and clusters, it's simply the block that generates. For trees, it will be the trunk. It defaults to stone, but typical values differ for each decoration.
+* **block** - Sets a decoration's main block. For ores and clusters, it's simply the block that generates. For trees, it will be the trunk. It defaults to stone for ores, but typical values differ for each decoration.
 
 ## Ore Decorations
 
