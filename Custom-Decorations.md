@@ -48,47 +48,27 @@ Example:
 
 # Customizing Your New Decoration
 
-You can customize your decoration in the same way tweak biomes. All decorations share a few customization options, but each decoration has their own unique set of options.
+You can customize your decoration in the same way tweak biomes. All decorations share a few customization options, but each decoration has their own unique set of options. You can set most of them through the standard `set` command.
+
+Example:
+
+    decoration.set("count", 10)
 
 ## All Decorations
 
 All decoration admit the `count` and `block` options.
 
-### setCount
+* **count** - Sets how many of this decoration to generate in a chunk. It defaults to 10, but typical values differ for each decoration.
 
-The command lets you set how many of this decoration you want to generate in a chunk. It defaults to 10, but typical values differ for each decoration.
-
-Example:
-
-    oreDec.setCount(20)
-
-### setBlock
-
-The command lets you set a decorations main block. For ores and clusters, it's simply the block that generates. For trees, it will be the trunk. It defaults to stone, but typical values differ for each decoration.
-
-Example:
-
-    oreDec.setBlock("minecraft:iron_ore")
+* **count** - Sets a decoration's main block. For ores and clusters, it's simply the block that generates. For trees, it will be the trunk. It defaults to stone, but typical values differ for each decoration.
 
 ## Ore Decorations
 
-Ore decorations admit three more options. These allow you to customize the options you typically think of when you imagine ores.
+Ore decorations admit three more options and one command. These allow you to customize the options you typically think of when you imagine ores.
 
-### setSize
+* **size** - Ses the amount of ore blocks that will generate per vein. This is not a rigid value, more like a recommendation. Defaults to 9.
 
-This command lets you set the amount of ore blocks that will generate per vein. This is not a rigid value, more like a recommendation. Defaults to 9.
-
-Example:
-
-    oreDec.setSize(10)
-
-### setHeights
-
-This command lets you set the the minimum and maximum y-value that this ore will generate at. Defaults to [0, 128].
-
-Example:
-
-    oreDec.setHeights(0, 32)
+* **minY, maxY** - Sets the the minimum and maximum y-value that this ore will generate at. Defaults to 0 and 128, respectively.
 
 ### addBlockToReplace
 
@@ -100,39 +80,22 @@ Example:
 
 ## Tree Decorations
 
-Tree decorations admit eight more options. These allow you to customize the options you typically think of when you imagine trees.
+Tree decorations admit seven more options and one command. These allow you to customize the options you typically think of when you imagine trees.
 
-### setHeight
+* **height** - Sets the how tall the tree will be. This is not a rigid value, more like a recommendation. Defaults to 4.
 
-This command lets you set the how tall the tree will be. This is not a rigid value, more like a recommendation. Defaults to 4.
+* **heightVariation** - Sets the maximum amount of variation in the tree's height. Defaults to 3.
 
-Example:
+* **leafBlock** - Sets the block that will generate as leaves. Defaults to regular oak leaves.
 
-    treeDec.setHeight(6)
+* **vineBlock** - Sets the block that will generate as vines. Defaults to regular vines.
 
-### setHeightVariation
+* **leahHeight** - Sets how tall the leaves should be on this tree. I would recommend only using even values, otherwise leaves look a bit wonky. Defaults to 4.
 
-This command lets you set the maximum amount of variation in the tree's height. Defaults to 3.
+* **checkCanGrow** - Sets if the tree will check that saplings can grow on block below it. If false, you must also add a soil block for the tree to generate. Defaults to true.
 
-Example:
+* **growVines** - Sets if the tree will generate hanging vines. Defaults to false.
 
-    treeDec.setHeightVariation(2)
-
-### setLeafBlock
-
-This command lets you set the block that will generate as leaves. Defaults to regular oak leaves.
-
-Example:
-
-    treeDec.setLeafBlock("minecraft:web")
-
-### setLeafHeight
-
-This command lets you set how tall the leaves should be on this tree. I would recommend only using even values, otherwise leaves look a bit wonky. Defaults to 4.
-
-Example:
-
-    treeDec.setLeafHeight(6)
 
 ### addSoilBlock
 
@@ -142,49 +105,13 @@ Example:
 
     treeDec.addSoilBlock("minecraft:stone")
 
-### setCheckCanGrow
-
-This command lets you set if the tree will check that saplings can grow on block below it. If false, you must also add a soil block for the tree to generate. Defaults to true.
-
-Example:
-
-    treeDec.setCheckCanGrow(false)
-
-### setGrowVines
-
-This command lets you set if the tree will generate hanging vines. Defaults to false.
-
-Example:
-
-    treeDec.setGrowVines(true)
-
-### setVineBlock
-
-This command lets you set the block that will generate as vines. Defaults to regular vines.
-
-Example:
-
-    treeDec.setVineBlock("minecraft:ice")
-
 ## Cluster Decorations
 
-Cluster decorations admit three more options. These allow you to customize the options you typically think of when you imagine clusters.
+Cluster decorations admit two more options and one command. These allow you to customize the options you typically think of when you imagine clusters.
 
-### setRadius
+* **radius** - Sets the radius over which this cluster can generate. Higher values will cause more spread out generation (flowers). Smaller values will cause the blocks to be clustered together (pumpkin). Defaults to 8
 
-This command lets you set the radius over which this cluster can generate. Higher values will cause more spread out generation (flowers). Smaller values will cause the blocks to be clustered together (pumpkin). Defaults to 8
-
-Example:
-
-    clusterDec.setRadius(20)
-
-### setHeight
-
-This command lets you set the the range y-values that this cluster will generate over. High values will cause the decoration to be able generate on steeply sloping cliffs. Defaults to 4.
-
-Example:
-
-    clusterDec.setHeight(2)
+* **height** - Sets the the range y-values that this cluster will generate over. High values will cause the decoration to be able generate on steeply sloping cliffs. Defaults to 4.
 
 ### addSoilBlock
 
@@ -196,23 +123,11 @@ Example:
 
 ## Splotch Decorations
 
-Ore decorations admit three more options. These allow you to customize the options you typically think of when you imagine ores.
+Ore decorations admit two more options and two command. These allow you to customize the options you typically think of when you imagine ores.
 
-### setSize
+* **size** - Sets the rough radius of blocks that will generate per splotch. This is not a rigid value, more like a recommendation. Defaults to 4.
 
-This command lets you set the rough radius of blocks that will generate per splotch. This is not a rigid value, more like a recommendation. Defaults to 4.
-
-Example:
-
-    splotchDec.setSize(5)
-
-### setRequiresBaseBlock
-
-This command lets you set if the splotch needs a base block. This is the block that must be present for the splotch to generate. For example, clay has water as a base block (you only find clay near water). If set to false, the splotch decoration can generate anywhere it finds blocks it can replace. Defaults to true.
-
-Example:
-
-    splotchDec.setRequiresBaseBlock(false)
+* **requiresBaseBlock** - Sets if the splotch needs a base block. This is the block that must be present for the splotch to generate. For example, clay has water as a base block (you only find clay near water). If set to false, the splotch decoration can generate anywhere it finds blocks it can replace. Defaults to true.
 
 ### addBaseBlock
 
