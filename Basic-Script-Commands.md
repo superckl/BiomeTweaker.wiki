@@ -368,11 +368,12 @@ Example
 
 ## removeBOP
 
-This command is identical to [remove](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#remove), except it removes the biome from BOP's generation system. This will cause the biome to no longer appear in the BOP world type.
+This command is identical to [remove](https://github.com/superckl/BiomeTweaker/wiki/Basic-Script-Commands#remove), except it removes the biome from BOP's generation system. You cna also specify climate types to have the biome only removed from those climates. This will cause the biome to no longer appear in the BOP world type.
 
 Example:
 
     myBiomes.removeBOP()
+    otherBiomes.removeBOP("COLD")
 
 ## addSubBiomeBOP
 
