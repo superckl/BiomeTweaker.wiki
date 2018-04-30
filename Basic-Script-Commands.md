@@ -159,8 +159,6 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 
 * **"oceanFillerBlock"** - Like `oceanTopBlock`, but used to set the filler block, directly under the top block. Usually "minecraft:stone". Note that this does not determine what block will appear below the surface. It only effects about 3-4 layers below the surface. Use `registerGenBlockRep` for the rest of the way to bedrock. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 
-* **"liquidFillerBlock"** - **Changed in v1.0.** Similar to `actualFillerBlock` before v1.0, but used for liquids (mainly in the oceans). Default is "minecraft:water".
-
 * **"temperature"** - Sets the temperature for the biome. This is used in determining whether it snows or rains, and factors into the foliage color. Second argument is a float. Values around 0 (-0.2 to 0.2) will cause snow if snow is enabled. Hot biomes are around 1.
 
 * **"humidity"** - I'm not entirely certain what this does, haven't tested enough, although it seems to factor into a biome's foliage color along with temperature. Second argument is float.
@@ -184,8 +182,6 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 * **"genStrongholds"** - Used to set of strongholds can appear in biomes. The second parameter must be a boolean (true/false)
 
 * **"isSpawnBiome"** - Used to set if biomes can be a valid spawn point for players. Second argument must be a boolean.
-
-* **"contiguousReplacement"** - If set to true, BiomeTweaker will attempt to keep block replacements consistent across contiguous biome areas. (Only useful if you have more than one replacement for the same block.)
 
 * **"genTallPlants"** - If set to false, plants such as sunflowers and double tall grass won't generate. **This is a global tweak, affecting all biomes.**
 
