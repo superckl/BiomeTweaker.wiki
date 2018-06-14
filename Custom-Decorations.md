@@ -82,7 +82,7 @@ Example:
 
 Tree decorations admit seven more options and one command. These allow you to customize the options you typically think of when you imagine trees.
 
-* **height** - Sets the how tall the tree will be. This is not a rigid value, more like a recommendation. Defaults to 4.
+* **minHeight** - Sets the how tall the tree will be. This is not a rigid value, more like a recommendation. Defaults to 4.
 
 * **heightVariation** - Sets the maximum amount of variation in the tree's height. Defaults to 3.
 
