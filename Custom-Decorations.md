@@ -56,7 +56,7 @@ Example:
 
 ## All Decorations
 
-All decoration admit the `count` and `block` options.
+All decoration admit the `count` and `mainBlock` options.
 
 * **count** - Sets how many of this decoration to generate in a chunk. It defaults to 10, but typical values differ for each decoration.
 
