@@ -279,6 +279,10 @@ Example
     taigaBiome.registerGenBlockRep("minecraft:stone", andesite)
     taigaBiome.registerGenBlockRep(4, "minecraft:stone", "minecraft:sandstone")
 
+## registerGenVillageBlockRep
+
+Similar to `registerGenBlockRep`, but replaces village blocks. Uses the same syntax.
+
 ## registerGenBiomeRep
 
 Another very powerful command that lets you replace biomes. This is mainly useful for removing those pesky hard-coded biomes. It takes only one argument, the biome to replace with.
