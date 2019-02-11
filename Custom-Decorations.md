@@ -90,7 +90,7 @@ Tree decorations admit seven more options and one command. These allow you to cu
 
 * **vineBlock** - Sets the block that will generate as vines. Defaults to regular vines.
 
-* **leahHeight** - Sets how tall the leaves should be on this tree. I would recommend only using even values, otherwise leaves look a bit wonky. Defaults to 4.
+* **leafHeight** - Sets how tall the leaves should be on this tree. I would recommend only using even values, otherwise leaves look a bit wonky. Defaults to 4.
 
 * **checkCanGrow** - Sets if the tree will check that saplings can grow on block below it. If false, you must also add a soil block for the tree to generate. Defaults to true.
 
