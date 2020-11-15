@@ -83,3 +83,4 @@ The block replacement objects have various properties you can set, they are give
 * **maxX, maxY, maxZ** - Sets the maximum coordinate this replacement should happen at. This is in *world* coordinates.
 * **minChunkX, minChunkZ** - Sets the minimum chunk coordinate this replacement should happen at. This is in *chunk* coordinates (0-15).
 * **maxChunkX, maxChunkZ** - Sets the maximum chunk coordinate this replacement should happen at. This is in *chunk* coordinates (0-15).
+* **contiguous** - If true, this replacement will attempt to be contiguous throughout the chunk. If combined with `contiguousReplacement` from the biome, the world will have contiguous replacements.
