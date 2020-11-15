@@ -192,6 +192,8 @@ This is by far the most useful command, allowing you to tweak nearly every setti
 * **"fogColor"** - Sets the fog (or horizon) color. Takes an integer representation of an RGB hex value. **Disabled by default. Requires [BiomeTweakerCore](https://github.com/superckl/BiomeTweaker/wiki/BiomeTweakerCore).**
 * **"genInitialSnow"** - Sets if the initial snow generator should run. Even if snow is disabled, snow will initially be placed in very cold biomes. Set to false to disable that.
 
+* **contiguousReplacement** - If true, any replacements with the `contiguous` property set to true will carry over for the entire swath of biome. Use this if you have multiple weighted replacements that you want to be contiguous in large swaths.
+
 Example:
 
     myBiomes.set("topBlock", "minecraft:netherrack")
