@@ -17,7 +17,7 @@ Example:
     blockStGlass.setProperty("color", "BLUE")
 
 
-Whew! That was a lot of commands, huh? Back to our andesite example, the property we're looking for is "variant" and the value is "andesite". There are several ways to look this up. The Minecraft wiki will have most of them for vanilla blocks. Otherwise you will have to ask mod authors or dig through the mod's code. You'll be looking for this section on the minecraft wiki:
+Whew! That was a lot of commands, huh? Back to our andesite example, the property we're looking for is "variant" and the value is "andesite". There are several ways to look this up. The Minecraft wiki will have most of them for vanilla blocks. Otherwise you can find this information in the in-game debug overlay. You'll be looking for this section on the minecraft wiki:
 
 ![](https://i.imgur.com/YHOrsF4.png)
 
