@@ -127,7 +127,7 @@ Ore decorations admit two more options and two command. These allow you to custo
 
 * **size** - Sets the rough radius of blocks that will generate per splotch. This is not a rigid value, more like a recommendation. Defaults to 4.
 
-* **requiresBaseBlock** - Sets if the splotch needs a base block. This is the block that must be present for the splotch to generate. For example, clay has water as a base block (you only find clay near water). If set to false, the splotch decoration can generate anywhere it finds blocks it can replace. Defaults to true.
+* **requiresBase** - Sets if the splotch needs a base block. This is the block that must be present for the splotch to generate. For example, clay has water as a base block (you only find clay near water). If set to false, the splotch decoration can generate anywhere it finds blocks it can replace. Defaults to true.
 
 ### addBaseBlock
 
