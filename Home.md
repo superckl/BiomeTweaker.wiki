@@ -10,4 +10,4 @@ Welcome to the BiomeTweaker wiki! Here you will find documentation on what Biome
 * [On the Topic of Biome Generation](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Biome-Generation)
 * [On the Topic of Block Replacement](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Block-Replacement)
 
-If you have a question that isn't covered here, you can tweet at [me on Twitter](https://twitter.com/superckl). There is also a dedicated BiomeTweaker channel in the [Realistic Terrain Generation Discord](https://discord.gg/YJcbcm).
+If you have a question that isn't covered here, you can tweet at [me on Twitter](https://twitter.com/superckl). There is also a dedicated BiomeTweaker channel in the [Realistic Terrain Generation Discord](https://discord.gg/2S4FC6mUhA).
