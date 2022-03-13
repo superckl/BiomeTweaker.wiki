@@ -8,6 +8,7 @@ BiomeTweakerCore is a optional complementary core mod for BiomeTweaker. It uses 
 * Setting `oceanTopBlockMeta`
 * Setting `oceanFillerBlock`
 * Setting `oceanFillerBlockMeta`
+* Setting `genInitialSnow`
 * Adding filler blocks via `addActualFillerBlock`
 * Overriding top and filler blocks in stubborn biomes
 
