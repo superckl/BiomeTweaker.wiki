@@ -5,6 +5,7 @@ With the port to Minecraft 1.18, many features no longer exist or their syntax h
 * A lot of this is accomplishable through resource packs. BiomeTweaker simply allows you to do these tweaks more easily.
 * Advanced block and replacement usage should be the same as MC 1.12.
 * BiomeTweakerCore is no longer required.
+* There will be no method to create biomes through BT. This is much more easily accomplished through a data pack.
 
 # Defining an Object
 
