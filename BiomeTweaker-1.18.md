@@ -127,7 +127,7 @@ Example:
 
 **This command only works with the `Tweaker` object.** This is a very powerful command that lets you control when block replacement and decoration placement is done. Any script lines appearing after this one and before the next `setPlacementStage` will apply during the specified stage. Valid stages can be found [here](https://github.com/superckl/BiomeTweaker/blob/1.18/src/main/java/me/superckl/biometweaker/common/world/gen/PlacementStage.java). The order in which they occur is.
 ```
-PRE_SURFACE -> POST_SURFACE -> PRE_CARVERS -> POST_CARVERS -> PRE_DECORATE -> POST_DECORATE
+PRE_SURFACE -> POST_SURFACE -> PRE_CARVERS -> POST_CARVERS -> PRE_LIQUID_CARVERS -> POST_LIQUID_CARVERS -> PRE_DECORATE -> POST_DECORATE
 ```
 
 See the [page on block replacement](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Block-Replacement) for more information of the block placement cycle. This resets to "PRE_SURFACE" for every script file.
