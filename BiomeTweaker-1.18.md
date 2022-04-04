@@ -6,7 +6,7 @@ With the port to Minecraft 1.18, many features no longer exist or their syntax h
 * Advanced block and replacement usage should be the same as MC 1.12.
 * BiomeTweakerCore is no longer required.
 * There will be no method to create biomes through BT. This is much more easily accomplished through a data pack.
-* Addition of features and carvers is data-driven. See the page on the new feature and carver system.
+* Addition of features and carvers is data-driven. See [the page on the new features and carvers system](https://github.com/superckl/BiomeTweaker/wiki/Features-and-Carvers-1.18).
 
 Example scripts can be found [here](https://github.com/superckl/BiomeTweaker/wiki/Example-Scripts-1.18).
 
