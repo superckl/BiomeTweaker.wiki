@@ -34,5 +34,25 @@ Tweaker.registerFeature("netherite_common")
 plains.addFeature("UNDERGROUND_ORES", "biometweaker:netherite_common")
 ```
 
+The full script is
+```
+plains = forBiomes("minecraft:plains")
+
+plains.set("precipitation", "snow")
+plains.set("waterColor", 0xFF0000)
+plains.set("skyColor", 0xFF0000)
+plains.set("fogColor", 0x00FF00)
+plains.set("grassColor", 0xFFFF00)
+plains.set("foliageColor", 0x0000FF)
+plains.set("temperature", 0)
+
+plains.removeCarver("AIR", "minecraft:cave")
+plains.removeCarver("AIR", "minecraft:cave_extra_underground")
+Tweaker.registerCarver("too_many_caves")
+plains.addCarver("AIR", "biometweaker:too_many_caves")
+
+Tweaker.registerFeature("netherite_common")
+plains.addFeature("UNDERGROUND_ORES", "biometweaker:netherite_common")
+```
 The result is as desired; you can see the colors are as we have set them, there are multiple cave openings in view with ancient debris spawning in them.
 ![2022-04-04_01 34 12](https://user-images.githubusercontent.com/2230216/161491058-3868d383-9aac-4252-a012-12b107ea47a8.png)
