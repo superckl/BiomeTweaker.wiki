@@ -176,7 +176,7 @@ Example:
 
 ## setWorld
 
-**This command only works with the `Tweaker` object.** This is a very powerful command that lets you control what world block replacement and decoration placement is done in. Any script lines appearing after this one and before the next `setWorld` will be done in the specified world. Takes a resource location for a level. By default, there is no world selected, so tweaks are applied to all worlds. This resets to all worlds for every script file, or you can reset it yourself by passing no arguments to the command. You can find a list of all known levels in the output files.
+**This command only works with the `Tweaker` object.** This command lets you control what world block replacement is done in. Any script lines appearing after this one and before the next `setWorld` will be done in the specified world. Takes a resource location for a level. By default, there is no world selected, so replacements are applied to all worlds. This resets to all worlds for every script file, or you can reset it yourself by passing no arguments to the command. You can find a list of all known levels in the output files.
 
 Example:
 
