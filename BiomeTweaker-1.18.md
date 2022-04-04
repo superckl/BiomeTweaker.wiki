@@ -82,6 +82,22 @@ Example:
 
     nether.removeFeature("UNDERGROUND_ORES", "minecraft:amethyst_geode")
 
+## registerFeature
+
+Registers a custom data-defined feature.  Can only be used with the Tweaker script object. See the feature and carver documentation for more details. Takes a string argument leading the placed feature json file. For example, the file `config/biometweaker/features/custom_feature.json` will be registered as `biometweaker:custom_feature` by the command:
+
+Example"
+
+    Tweaker.registerCarver("custom_feature")
+
+## addFeature
+
+This is used to add features to a biome such as custom ores and trees. Takes a decoration stage argument, for example, "UNDERGROUND_ORES", and a feature resource location. **This could be a vanilla feature or your own custom feature. See the feature documentation on how to make custom features.** You can alternatively specify "ALL" for the stage.
+
+Example:
+
+    overworld.addFeature("UNDERGROUND_ORES", "biometweaker:overworld_ancient_debris")
+
 ## removeCarver
 
 This is used to remove carvers from a biome such as caves and canyons. Takes a carving stage argument, for example, "AIR", and a feature resource location. All carvers can be found in the carver output. You can alternatively specify "ALL" for either or both the stage and carver.
@@ -93,6 +109,22 @@ AIR, LIQUID
 Example:
 
     nether.removeCarver("AIR", "minecraft:cave")
+
+## registerCarver
+
+Registers a custom data-defined carver.  Can only be used with the Tweaker script object. See the feature and carver documentation for more details. Takes a string argument leading the configured carver json file. For example, the file `config/biometweaker/carvers/custom_carver.json` will be registered as `biometweaker:custom_carver` by the command:
+
+Example"
+
+    Tweaker.registerCarver("custom_carver")
+
+## addCarver
+
+This is used to add carvers to a biome such as custom caves or canyons. Takes a carving stage argument and a carver resource location. **This could be a vanilla carver or your own custom carver. See the feature and carver documentation on how to make custom carver.** You can alternatively specify "ALL" for the stage.
+
+Example:
+
+    overworld.addCarver("AIR", "biometweaker:big_caves")
 
 ## addDicTypes
 
