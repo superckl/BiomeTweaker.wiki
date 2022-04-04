@@ -1,6 +1,6 @@
 # Radioactive Plains
 
-This is a somewhat contrived example to show off the various features in BiomeTweaker. Say we wanted to make the plains look "radioactive". This would affect the various colors in the biomes, say turning the sky and water red, the leaves blue, and the grass yellow. The fog in the distance looks green due to he residual radioactivity. Furthermore, a lot more caves have formed and some of the stone has turned into ancient debris! Furthermore, the nuclear fallout has made it very cold and it now snows in the plains.
+This is a somewhat contrived example to show off the various features in BiomeTweaker. Say we wanted to make the plains look "radioactive". This would affect the various colors in the biomes, say turning the sky and water red, the leaves blue, and the grass yellow. The fog in the distance looks green due to he residual radioactivity. Additionally, a lot more caves have formed and some of the stone has turned into ancient debris! Furthermore, the nuclear fallout has made it very cold and it now snows in the plains.
 
 To begin, create a blank script file `config/biometweaker/scripts/radioactive_plains.cfg`. We can then create the object representing the plains biome in our script:
 ```
