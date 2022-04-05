@@ -12,7 +12,7 @@ Example scripts can be found [here](https://github.com/superckl/BiomeTweaker/wik
 
 # Defining an Object
 
-This should function the same as it did in MC 1.12, excepting that custom decorations have been removed.
+This should function the same as it did in MC 1.12, excepting that custom decorations have been removed in favor of the new features and carvers system.
 
 # Operating on Objects
 
