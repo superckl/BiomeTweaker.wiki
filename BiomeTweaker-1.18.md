@@ -54,6 +54,8 @@ This is the same syntax as in MC 1.12, but the various properties you can set ha
 
 * **"disableSaplingGrowth"** - Sets if saplings should not be allowed to grow in this biome. This may not work for modded spalings and **does** prevent the player from using bonemeal to grow the sapling. Takes a boolean value.
 
+* **"ambientLoopSound"** - Sets the ambient sound effect that plays on loop in a biome. Takes a resource location for the sound event.
+
 ## addSpawn
 
 This commands is used to add Entity spawns to  a biome. It four arguments. First the category for this spawn which can be any valid mob category. Look through the entity output files to see the valid values for this. An example is `"MONSTER"`. Second is the resource location of the entity you wish to spawn. Third is the minimum group size (integer), and fourth is the maximum group size (integer). You can alternatively specially "ALL" for the category to add this spawn to all categories.
@@ -166,6 +168,30 @@ This command allows you to add ambient mob (potion) effects to biomes. The way i
 Example
     
     badBiome.addMobEffect("minecraft:player", "minecraft:instant_damage")
+
+## setAmientAdditions
+
+Sets the additional sound that can play in a biome. This is used, for example, to play the spooky cave sound every so often. Takes a resource location for the sound event and a float chance to play the sound.
+
+Example
+
+    plains.setAmbientAdditions("minecraft:block.anvil.fall", 0.01)
+
+## setBackgroundMusic
+
+Sets the background music that plays in a biome. Takes a resource location for the sound event, an integer for the minimum delay in ticks between plays, an integer for the maximum delay, and a boolean determining the music should stop the currently playing music.
+
+Example
+
+    plains.setBackgroundMusic("music.under_water", 1200, 24000, false)
+
+## setAmbientParticle
+
+Sets the ambient particles that float in the biome. Takes a resource location for the particle and a float chance of spawning. Currently only simple particles that require no configuration are allowed.
+
+Example
+
+    nether.setAmbientParticle("minecraft:flame", 0.01)
 
 ## setStage or setScriptStage
 
