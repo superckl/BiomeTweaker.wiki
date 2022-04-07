@@ -46,6 +46,14 @@ This is the same syntax as in MC 1.12, but the various properties you can set ha
 
 * **"category"** - Sets the category of this biome. This is used for determining various aesthetic things and a few minor functional things. Look through the biome output files for the various values this accepts. An example is `"TAIGA"`.
 
+* **"disableSleep"** - Sets if sleep should be disabled in this biome. Players will be unable to sleep in beds in this biome if this is true. Takes a boolean value.
+
+* **"disableBonemeal"** - Sets if bonemeal should be disabled in this biome. Players will be unable to use bonemeal in this biome. Comes with a config option determining whether or not the bonemeal is till consumed despite not doing anything. Takes a boolean value.
+
+* **"disableCropGrowth"** - Sets if crops should not be allowed to grow in this biome. This may not work for modded crops and **does not** prevent the player from using bonemeal to grow the crop. Takes a boolean value.
+
+* **"disableSaplingGrowth"** - Sets if saplings should not be allowed to grow in this biome. This may not work for modded spalings and **does** prevent the player from using bonemeal to grow the sapling. Takes a boolean value.
+
 ## addSpawn
 
 This commands is used to add Entity spawns to  a biome. It four arguments. First the category for this spawn which can be any valid mob category. Look through the entity output files to see the valid values for this. An example is `"MONSTER"`. Second is the resource location of the entity you wish to spawn. Third is the minimum group size (integer), and fourth is the maximum group size (integer). You can alternatively specially "ALL" for the category to add this spawn to all categories.
@@ -150,6 +158,14 @@ Example
 
     taigaBiome.registerGenBlockRep("minecraft:stone", "minecraft:andesite")
     taigaBiome.registerGenBlockRep(4, "minecraft:stone", "minecraft:sandstone")
+
+## addMobEffect
+
+This command allows you to add ambient mob (potion) effects to biomes. The way in which these effects are applied is customizable. Takes two arguments, first is a resource location for the entity type that the effect should be applied to. You can find this in the entity output files. Second is either a resource location for a mob effect such "minecraft:strength" or a mob effect object. If you simply pass a resource location, the default values will be used; amplifer: 0, duration, 200, interval: 198, chance: 1, visibleParticles: true, showIcon: true. See the page on custom mob effects for more details.
+
+Example
+    
+    badBiome.addMobEffect("minecraft:player", "minecraft:instant_damage")
 
 ## setStage or setScriptStage
 
