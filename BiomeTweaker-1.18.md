@@ -58,11 +58,11 @@ This is the same syntax as in MC 1.12, but the various properties you can set ha
 
 ## addSpawn
 
-This commands is used to add Entity spawns to  a biome. It four arguments. First the category for this spawn which can be any valid mob category. Look through the entity output files to see the valid values for this. An example is `"MONSTER"`. Second is the resource location of the entity you wish to spawn. Third is the minimum group size (integer), and fourth is the maximum group size (integer). You can alternatively specially "ALL" for the category to add this spawn to all categories.
+This commands is used to add Entity spawns to  a biome. It has five arguments. First the category for this spawn which can be any valid mob category. Look through the entity output files to see the valid values for this. An example is `"MONSTER"`. Second is the resource location of the entity you wish to spawn. Third is the weight (integer). Fourth is the minimum group size (integer), and fifth is the maximum group size (integer). You can alternatively specially "ALL" for the category to add this spawn to all categories.
 
 Example:
 
-    taigaBiome.addSpawn("MONSTER", "minecraft:zombie", 1, 5)
+    taigaBiome.addSpawn("MONSTER", "minecraft:zombie", 20, 1, 5)
 
 ## removeSpawn
 
