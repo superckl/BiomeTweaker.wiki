@@ -138,7 +138,7 @@ Example:
 
 ## addDicTypes
 
-Used to add a type to the BiomeDictionary for a biome. This is mainly used by other mods to keep tabs on biomes. You can specify what you want, but the default values can be found [here] (excepting custom values)(https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeDictionary.java).
+Used to add a type to the BiomeDictionary for a biome. This is mainly used by other mods to keep tabs on biomes. New types must be created by the `createDicType` command, and the default types can be found [here] (excepting custom values)(https://github.com/MinecraftForge/MinecraftForge/blob/master/src/main/java/net/minecraftforge/common/BiomeDictionary.java).
 
 Example:
 
