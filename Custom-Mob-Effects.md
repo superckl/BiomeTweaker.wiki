@@ -10,7 +10,7 @@ This command takes one argument which is the resource location of the mob effect
 
 * **"interval"** - The interval, in ticks, after which the effect is reapplied. You can use this to make the effect continuous or intermittent. For example, if the duration is 100 ticks, you can set the interval to 98 ticks so that the effect is reapplied before the previous one expires. Takes an integer argument defaulting to 198.
 
-* **"chance"** - The random chance that is effect is actually applied after the interval. This can be used to make the effect appear more random and not just on a fixed timer. Takes a float argument between 0 and 1 defaulting to 1.
+* **"chance"** - The random chance that the effect is actually applied after the interval. This can be used to make the effect appear more random and not just on a fixed timer. Takes a float argument between 0 and 1 defaulting to 1.
 
 * **"visibleParticles"** - If the particles from the effect should be visible. Takes a boolean argument defaulting to false.
 
