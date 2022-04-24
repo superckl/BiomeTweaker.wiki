@@ -146,11 +146,11 @@ Example:
 
 ## createDicType
 
-Used to create a biome dictionary type. Takes a string name and a variable number of string names of subtypes. Subtypes must already exist in the biome dictionary.
+Used to create a biome dictionary type. Only works with the Tweaker object. Takes a string name and a variable number of string names of subtypes. Subtypes must already exist in the biome dictionary.
 
 Example:
 
-    taigaBiome.createDicType("TROPICAL", "BEACH", "JUNGLE")
+    Tweaker.createDicType("TROPICAL", "BEACH", "JUNGLE")
 
 ## registerGenBlockRep
 
