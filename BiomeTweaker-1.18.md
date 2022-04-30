@@ -55,6 +55,7 @@ This is the same syntax as in MC 1.12, but the various properties you can set ha
 * **"disableSaplingGrowth"** - Sets if saplings should not be allowed to grow in this biome. This may not work for modded spalings and **does** prevent the player from using bonemeal to grow the sapling. Takes a boolean value.
 
 * **"ambientLoopSound"** - Sets the ambient sound effect that plays on loop in a biome. Takes a resource location for the sound event.
+* **"fogShape"** - The shape of rendered fog around the player. Can be either "CYLINDER" or "SPHERE".
 
 ## addSpawn
 
@@ -176,6 +177,26 @@ Sets the additional sound that can play in a biome. This is used, for example, t
 Example
 
     plains.setAmbientAdditions("minecraft:block.anvil.fall", 0.01)
+
+## addNearFogModifier
+
+Adds a multiplicative modifier to the near-plane distance for rendered fog. Takes three arguments: A float modifier and two integers specifying the min and max y to apply this modifier for. The integers are optional and will default to all y-values. Modifiers that apply to the same y-levels will stack multiplicatively.
+
+Example:
+
+```
+plains.addNearFogModifier(0.5, 0, 60)
+```
+
+## addFarFogModifier
+
+Adds a multiplicative modifier to the far-plane distance for fog. Identical to `addNearFogModifier` otherwise.
+
+Example:
+
+```
+plains.addFarFogModifier(1.5, 70, 90)
+```
 
 ## setBackgroundMusic
 
