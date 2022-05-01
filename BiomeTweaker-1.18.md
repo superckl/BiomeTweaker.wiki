@@ -155,7 +155,7 @@ Example:
 
 ## registerGenBlockRep
 
-A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and one optional arguments. First, optionally, a weight. If there are multiple replacements registered for the same block, you can specify a selection weight here. If none is specified, it will default to 1. Second, the block that should be replaced. Third, the block to replace with. See [the page on block replacement](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Block-Replacement) for more advanced uses of this command. 
+A very powerful command that allows you to register replacements for any block present after early generation. With vanilla generation, the only blocks present are stone and water (lava in the nether, endstone in the end). This takes two required arguments and one optional arguments. First, optionally, a weight. If there are multiple replacements registered for the same block, you can specify a selection weight here. If none is specified, it will default to 1. Second, the block that should **be replaced**. Third, the block **to replace with**. See [the page on block replacement](https://github.com/superckl/BiomeTweaker/wiki/On-the-Topic-of-Block-Replacement) for more advanced uses of this command. 
 
 Example
 
